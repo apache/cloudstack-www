@@ -16,33 +16,31 @@ The CloudStack 4.22.2.0 release is a maintenance release as part of its 4.22.x L
 
 <!-- truncate -->
 
-· SystemVM template updated to Debian 12.15
+· Updates systemvm template version to debian 12.15
 
-· Incremental NAS backup support for KVM
+· Support for Ubuntu 26.04 LTS as management server and KVM host
 
-· Support for removing VMs from instance groups
+· Support for incremental NAS backup for KVM
 
-· New VM detail for the KVM hint dedicated feature
+· Support for OpenTelemetry tracing instrumentation to API layer
 
-· Ubuntu 26.04 support: removed requiretty from /etc/sudoers.d/cloudstack and fixed setup-sysvm-tmplt
+· Support for additional metrics for virtual machine orchestration
 
-· Improvements and fixes to the Netris plugin
+· Import VM improvements, mainly RBD support, volume format, and cluster selection
 
-· VM import improvements: RBD support, volume format, and cluster selection
+· Allows removing VMs from instance groups
 
-· Project members can resolve their own project role
+· Support for VM detail for KVM hint dedicated feature
 
-· Linstor: incremental snapshots on secondary storage and controller token authentication support
+· Netris network plugin improvements and fixes
+
+· Linstor storage plugin improvements
 
 · Console proxy performance optimizations
 
-· Improved performance of the listTemplates API
+· List templates performance improvements
 
-· Optimized batch reads for VM network statistics
-
-· Additional metrics for virtual machine orchestration
-
-· OpenTelemetry tracing instrumentation for the API layer
+· Network stats batch reads optimizations
 
 CloudStack LTS branches are supported for 24 months and will receive updates for the first 18 months and only security updates in the last 6 months.
 
