@@ -12,7 +12,7 @@ slug: cloudstack-4.22.2.0-release
 
 The Apache CloudStack project is pleased to announce the release of CloudStack 4.22.2.0.
 
-The CloudStack 4.22.2.0 release is a maintenance release as part of its 4.22.x LTS branch and contains around 200 fixes and improvements since the CloudStack 4.22.1.0 release. Some of the highlights include:
+The CloudStack 4.22.2.0 release is a maintenance release as part of its 4.22.x LTS branch and contains around 170 fixes and improvements since the CloudStack 4.22.1.0 release. Some of the highlights include:
 
 <!-- truncate -->
 
