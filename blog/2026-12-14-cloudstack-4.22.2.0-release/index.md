@@ -88,7 +88,7 @@ https://www.shapeblue.com/cloudstack-packages/
 </div>
 <div className="col col--9">
 <em>
-“Apache CloudStack 4.22.2.0 is the result of a community-wide effort. As release manager, I’d like to thank everyone who reported issues, contributed fixes and improvements, reviewed changes, and tested the release candidates. Your work helped to bring new features, 200+ fixes and improvements to the 4.22 LTS branch.
+“Apache CloudStack 4.22.2.0 is the result of a community-wide effort. As release manager, I’d like to thank everyone who reported issues, contributed fixes and improvements, reviewed changes, and tested the release candidates. Your work helped to bring new features, 170+ fixes and improvements to the 4.22 LTS branch.
 
 The new Ubuntu 26.04 LTS support expands deployment options, while incremental NAS backups for KVM reduce the amount of data backed up after the initial full backup. The support for OpenTelemetry tracing and additional VM orchestration metrics make it easier to diagnose issues in your CloudStack environment. The release also gives CloudStack users more flexibility when importing VMs and improves the performance of console access, template listings, and network statistics collection.”
 </em>
