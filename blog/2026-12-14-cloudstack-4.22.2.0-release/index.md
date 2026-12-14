@@ -16,31 +16,31 @@ The CloudStack 4.22.2.0 release is a maintenance release as part of its 4.22.x L
 
 <!-- truncate -->
 
-· Updates systemvm template version to debian 12.15
+· **SystemVM template updated to Debian 12.15** – The template used for virtual routers, console proxy and secondary storage VMs is now built on Debian 12.15, so system VMs get the latest Debian fixes and security updates.
 
-· Support for Ubuntu 26.04 LTS as management server and KVM host
+· **Ubuntu 26.04 LTS support** – Management servers and KVM hosts can now run on Ubuntu 26.04 LTS. The Debian packages have also been updated to work with Java 21.
 
-· Support for incremental NAS backup for KVM
+· **Incremental NAS backups for KVM** – After the first full backup, the NAS backup provider can back up only the data that changed since the previous backup. For large VMs this means much smaller backups and much shorter backup windows. The feature is enabled per zone with `nas.backup.incremental.enabled`, and a new full backup is taken every 10 backups by default (`nas.backup.full.every`).
 
-· Support for OpenTelemetry tracing instrumentation to API layer
+· **OpenTelemetry tracing for the API** – When the OpenTelemetry Java agent is attached to the management server, every API call is traced and labelled with the API command name, with database queries and outgoing HTTP calls shown as part of the same trace. This makes it much easier to see where a slow API call spends its time. Without the agent nothing changes and there is no overhead.
 
-· Support for additional metrics for virtual machine orchestration
+· **Additional metrics for VM orchestration** – The management server now publishes its internal metrics over JMX, and plugins can register metrics of their own. Operators can watch them with the JMX monitoring tools they already use.
 
-· Import VM improvements, mainly RBD support, volume format, and cluster selection
+· **Import VM improvements** – KVM VMs can now be imported from disks on Ceph RBD primary storage, just as data volumes already could. Imported volumes keep the disk format the hypervisor reports, and the import always runs on a host that can reach the chosen storage pool, which avoids failures in zones with several clusters.
 
-· Allows removing VMs from instance groups
+· **Removing VMs from instance groups** – A VM can now be taken out of its instance group simply by updating it with an empty group. Previously this was only possible by editing the database or removing the VM.
 
-· Support for VM detail for KVM hint dedicated feature
+· **KVM "hint dedicated" VM setting** – The new `kvm.hint.dedicated` VM setting tells the guest OS that its vCPUs run on dedicated physical CPUs, so the guest kernel can apply optimisations meant for that setup. This helps latency-sensitive workloads that use CPU pinning.
 
-· Netris network plugin improvements and fixes
+· **Netris network plugin improvements and fixes** – The Netris integration gains support for L2 networks, CloudStack Kubernetes Service clusters, redundant VPC virtual routers, VPN on NATted offerings, autoscale groups and NAT/port forwarding on secondary IPs, together with a number of fixes.
 
-· Linstor storage plugin improvements
+· **Linstor storage plugin improvements** – Linstor volumes now support incremental snapshots on secondary storage and incremental NAS backups, and CloudStack can authenticate to the Linstor controller with an API token. Live migration with storage into Linstor and snapshots of encrypted Linstor volumes have also been fixed.
 
-· Console proxy performance optimizations
+· **Console proxy performance optimizations** – Opening many console sessions at the same time is now more reliable, and closing a console tab now also closes the VNC connection on the KVM host. An optional reconnection window (`consoleproxy.session.reconnection.window`) lets a dropped console session reconnect.
 
-· List templates performance improvements
+· **Faster template listing** – A new optimised query path for `listTemplates` skips the heavy template database view. In clouds with many templates this greatly reduces response times and database load. It is off by default and can be turned on with `template.list.bypass.view`.
 
-· Network stats batch reads optimizations
+· **Optimised network statistics collection** – VM network statistics are now collected with a few batched database queries per VM, instead of two queries for every NIC. This lowers the database load in large environments.
 
 CloudStack LTS branches are supported for 24 months and will receive updates for the first 18 months and only security updates in the last 6 months.
 
