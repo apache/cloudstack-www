@@ -20,8 +20,12 @@ involved with the community.
               </div>
             </div>
 
-            <div className="horizontal-card">
+            <div className="horizontal-card" hidden>
               <div className="hc-header">Upcoming Events:</div>
+            </div>
+
+            <div className="horizontal-card">
+              <div className="hc-header">Past Events:</div>
               <div className="row">
                 <div className="col-lg-9 pt-3 px-4">
                   <img src="/img/CCC-2026.jpg" alt="" className="events-img events-overview-img"/>
@@ -30,14 +34,9 @@ involved with the community.
                   <p className="events-info"><img src="img/calendar_icon.png" className="me-2" alt=""/>November 18-20, 2026</p>
                 </div>
                 <div className="col-lg-3 px-4 events-btn-margin d-flex justify-content-center justify-content-lg-end align-items-center">
-                  <a href="https://www.eventbrite.com/e/cloudstack-collaboration-conference-2026-tickets-1975705589603?aff=oddtdtcreator" className="btn btn-primary me-3">Register</a>
 		  <a href="https://www.cloudstackcollab.org/" target="_blank" className="btn btn-outline-secondary me-3" >Read More</a>
                 </div>
               </div>
-            </div>
-
-            <div className="horizontal-card">
-              <div className="hc-header">Past Events:</div>
               <div className="row">
                 <div className="col-lg-9 pt-3 px-4">
                   <img src="/img/CoC2026.png" alt="" className="events-img events-overview-img"/>
@@ -46,7 +45,6 @@ involved with the community.
                   <p className="events-info"><img src="img/calendar_icon.png" className="me-2" alt=""/>October 11-14, 2026</p>
                 </div>
                 <div className="col-lg-3 px-4 events-btn-margin d-flex justify-content-center justify-content-lg-end align-items-center">
-                  <a href="https://web.cvent.com/event/ac71ce47-2b5f-424c-abfe-5b48255315fb/register" target="_blank" rel="noopener noreferrer" className="btn btn-primary me-3">Register</a>
                   <a href="/blog/coceu-2026" className="btn btn-outline-secondary me-3">Read More</a>
                 </div>
               </div>
