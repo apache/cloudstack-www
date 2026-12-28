@@ -10,7 +10,7 @@ slug: cseug-2024
 ![](banner.png "Blog Header Image")
 
 
-# Apache CloudStack is thrilled to share that the autumn edition of
+## Apache CloudStack is thrilled to share that the autumn edition of
   CloudStack European User Group 2024 is scheduled for September 19th
   and will happen in Frankfurt, Germany!
 

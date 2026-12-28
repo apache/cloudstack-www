@@ -8,7 +8,7 @@ slug: cloudstack-4.20.0.0-release
 
 [![](banner.png "Apache CloudStack 4.20.0.0 Release")](/blog/cloudstack-4.20.0.0-release)
 
-# Apache CloudStack LTS Release 4.20.0.0
+## Apache CloudStack LTS Release 4.20.0.0
 
 The Apache CloudStack project is pleased to announce the release of
 CloudStack 4.20.0.0.
@@ -54,7 +54,7 @@ currently deployed in thousands of organizations globally.
 More information about Apache CloudStack can be found at:  
 https://cloudstack.apache.org/
 
-# Documentation
+## Documentation
 
 What's new in CloudStack 4.20.0.0:  
 https://docs.cloudstack.apache.org/en/4.20.0.0/releasenotes/about.html
@@ -68,7 +68,7 @@ The official installation, administration, and API documentation for
 each of the releases are available on our documentation page:  
 https://docs.cloudstack.apache.org/
 
-# Downloads
+## Downloads
 
 The official source code for the 4.20.0.0 release can be downloaded from
 our downloads page:  
@@ -86,12 +86,12 @@ https://www.shapeblue.com/packages/
 
 
 
-#  A Word from the Community
+##  A Word from the Community
 
 <div className="row">
 <div className="col col--3">
 
-![](/img/authors/joao.jpg "João Jandre Paraquetti" class="blog-image")
+![](/img/authors/joao.jpg "João Jandre Paraquetti")
 
 </div>
 <div className="col col--9">
@@ -119,7 +119,7 @@ Furthermore, already existing features were revamped, such as the Quota plugin, 
 <div className="row">
 <div className="col col--3">
 
-![](/img/authors/gutoveronezi.jpeg "Daniel Augusto Veronezi Salvador" class="blog-image")
+![](/img/authors/gutoveronezi.jpeg "Daniel Augusto Veronezi Salvador")
 
 </div>
 <div className="col col--9">

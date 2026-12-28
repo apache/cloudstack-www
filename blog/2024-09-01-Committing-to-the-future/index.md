@@ -46,7 +46,7 @@ for learning and growth.
 <div className="row">
 <div className="col col--3">
 
-![](rohit.png "Rohit Yadav" class="blog-image")
+![](rohit.png "Rohit Yadav")
 
 </div>
 <div className="col col--9">
@@ -75,7 +75,7 @@ worldwide.
 <div className="row">
 <div className="col col--3">
 
-![](dahn.png "Daan Hoogland" class="blog-image")
+![](dahn.png "Daan Hoogland")
 
 </div>
 <div className="col col--9">
@@ -96,7 +96,7 @@ to be as you need it."
 <div className="row">
 <div className="col col--3">
 
-![](swen.png "Swen Brüseke" class="blog-image")
+![](swen.png "Swen Brüseke")
 
 </div>
 <div className="col col--9">
@@ -132,7 +132,7 @@ opportunities and collaborations.
 <div className="row">
 <div className="col col--3">
 
-![](abhishek.png "Abhishek Kumar" class="blog-image")
+![](abhishek.png "Abhishek Kumar")
 
 </div>
 <div className="col col--9">

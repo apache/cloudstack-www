@@ -8,7 +8,7 @@ slug: terraform-provider-0.7.0-release
 
 [![](ACS-terraform-0.7.0.png "Apache CloudStack Terraform Provider 0.7.0 Release")](/blog/terraform-provider-0.7.0-release)
 
-# Apache CloudStack Terraform Provider v0.7.0
+## Apache CloudStack Terraform Provider v0.7.0
 
 The Apache CloudStack project is pleased to announce the release of CloudStack Terraform Provider v0.7.0.
 

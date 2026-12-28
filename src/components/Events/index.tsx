@@ -80,7 +80,7 @@ involved with the community.
                   <p className="events-info"><img src="img/calendar_icon.png" className="me-2" alt=""/>March 23-26, 2026</p>
                 </div>
                 <div className="col-lg-3 px-4 events-btn-margin d-flex justify-content-center justify-content-lg-end align-items-center">
-                  <a href="/blog/cloudfest-2026" target="_blank" target="_blank" className="btn btn-outline-secondary me-3" >Read More</a>
+                  <a href="/blog/cloudfest-2026" target="_blank" className="btn btn-outline-secondary me-3" >Read More</a>
                 </div>
               </div>
               <div className="row">

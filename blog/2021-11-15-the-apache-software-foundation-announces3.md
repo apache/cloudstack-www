@@ -56,7 +56,7 @@ Improved tools & management:
 - New API endpoint to update pod management network IP range
 - New API endpoint to update VLAN IP range
 
-# Documentation
+## Documentation
 The full list of new features can be found in the project release
 notes at https://docs.cloudstack.apache.org/en/4.16.0.0/releasenotes/changes.html
 
@@ -68,7 +68,7 @@ The official installation, administration and API documentation for
 each of the releases are available on our documentation page:
 https://docs.cloudstack.apache.org/
 
-# Downloads:
+## Downloads:
 The official source code for the 4.16.0.0 release can be downloaded
 from our downloads page: https://cloudstack.apache.org/downloads.html
 

@@ -11,7 +11,7 @@ The Apache CloudStack project is pleased to announce the release of CloudStack 4
 Apache CloudStack is an integrated Infrastructure-as-a-Service (IaaS) software platform allowing users to build feature-rich public and private cloud environments. CloudStack includes an intuitive user interface and rich API for managing the compute, networking, software, and storage resources. The project became an Apache top level project in March 2013. More information about Apache CloudStack can be found at:
 http://cloudstack.apache.org/
 
-# Documentation
+## Documentation
 
 What's new in CloudStack 4.11.1.0:
 http://docs.cloudstack.apache.org/projects/cloudstack-release-notes/en/4.11.1.0/about.html
@@ -22,7 +22,7 @@ http://docs.cloudstack.apache.org/projects/cloudstack-release-notes/en/4.11.1.0
 The official installation, administration and API documentation for each of the releases are available on our documentation page:
 http://docs.cloudstack.apache.org/
 
-# Downloads
+## Downloads
 
 The official source code for the 4.11.1.0 release can be downloaded from our downloads page:
 http://cloudstack.apache.org/downloads.html

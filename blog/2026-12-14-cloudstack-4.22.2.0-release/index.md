@@ -8,7 +8,7 @@ slug: cloudstack-4.22.2.0-release
 
 [![](ACS-4.22.2.0.png "Apache CloudStack 4.22.2.0 Release")](/blog/cloudstack-4.22.2.0-release)
 
-# Apache CloudStack LTS Maintenance Release 4.22.2.0
+## Apache CloudStack LTS Maintenance Release 4.22.2.0
 
 The Apache CloudStack project is pleased to announce the release of CloudStack 4.22.2.0.
 
@@ -48,7 +48,7 @@ Apache CloudStack is an open-source software system designed to deploy and manag
 
 More information about Apache CloudStack can be found at: https://cloudstack.apache.org/
 
-# Documentation
+## Documentation
 
 What's new in CloudStack 4.22.2.0: https://docs.cloudstack.apache.org/en/4.22.2.0/releasenotes/about.html
 
@@ -56,7 +56,7 @@ The 4.22.2.0 release notes include a full list of issues fixed, as well as upgra
 
 The official installation, administration, and API documentation for each of the releases are available on our documentation page: https://docs.cloudstack.apache.org/
 
-# Downloads
+## Downloads
 
 The official source code for the 4.22.2.0 release can be downloaded from our downloads page:
 
@@ -83,7 +83,7 @@ https://www.shapeblue.com/cloudstack-packages/
 <div className="row">
 <div className="col col--3">
 
-![](/img/authors/vladi.jpg "Vladimir Petrov" class="blog-image")
+![](/img/authors/vladi.jpg "Vladimir Petrov")
 
 </div>
 <div className="col col--9">

@@ -62,7 +62,7 @@ full event agenda!
 <div className="row">
 <div className="col col--3">
 
-![](JohnWhite.png "John White" class="blog-image")
+![](JohnWhite.png "John White")
 
 </div>
 <div className="col col--9">
@@ -83,7 +83,7 @@ open-source technologies and will address:
 <div className="row">
 <div className="col col--3">
 
-![](SunilGupta.png "Sunil Gupta" class="blog-image")
+![](SunilGupta.png "Sunil Gupta")
 
 </div>
 <div className="col col--9">
@@ -102,7 +102,7 @@ partner’s technology stack.
 <div className="row">
 <div className="col col--3">
 
-![](RohitYadav.png "Rohit Yadav" class="blog-image")
+![](RohitYadav.png "Rohit Yadav")
 
 </div>
 <div className="col col--9">
@@ -125,7 +125,7 @@ new integrations, performance improvements, and security updates.
 <div className="row">
 <div className="col col--3">
 
-![](WidodenHollander.png "Wido den Hollander" class="blog-image")
+![](WidodenHollander.png "Wido den Hollander")
 
 </div>
 <div className="col col--9">
@@ -144,7 +144,7 @@ network and have CloudStack benefit from it.
 <div className="row">
 <div className="col col--3">
 
-![](AndrijaPanic.png "Andrija Panic" class="blog-image")
+![](AndrijaPanic.png "Andrija Panic")
 
 </div>
 <div className="col col--9">
@@ -175,7 +175,7 @@ friendly atmosphere.
 </div>
 <div className="col col--6">
 
-![](social1.png "social event" class="blog-image")
+![](social1.png "social event")
 
 </div>
 </div>
@@ -193,11 +193,11 @@ cloud technology and Apache CloudStack!
 </div>
 <div className="col col--6">
 
-![](social2.jpg "social event" class="blog-image")
+![](social2.jpg "social event")
 
 </div>
 </div>
 
 ### CloudStack Collaboration Conference 2024 - Made Possible with the Generous Support of Our Sponsors
 
-![](sponsors.png "sponsors" class="blog-image")
+![](sponsors.png "sponsors")

@@ -49,11 +49,12 @@ slug: how_to_mitigate_openssl_heartbleed
 <h2>Verification</h2>
 
 <p>On each System VM, you can test if it has non-vulnerable openssl packages installed by listing installed packages and looking at the installed versions of openssl and libssl. As in the example below, for a system to be non-vulnerable, the packages need to be at or above version 1.0.1e-2+deb7u6:</p>
-<pre>
+
+```
 root@v-14-VM:~# dpkg -l|grep ssl
 ii  libssl1.0.0:i386                     1.0.1e-2+deb7u6                  i386         SSL shared libraries
 ii  openssl                              1.0.1e-2+deb7u6                  i386         Secure Socket Layer (SSL) binary and related cryptographic tools
-</pre>
+```
 
 <p>We realize that for larger installations where System VMs are being actively created and destroyed based on customer demand, this is a very rough stop-gap. The Apache CloudStack security team is actively working on a more permanent fix and will be releasing that to the community as soon as possible.</p>
 

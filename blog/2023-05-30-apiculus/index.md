@@ -23,7 +23,7 @@ private and hybrid clouds globally.
 
 ![](apiculus.png "Apiculus")
 
-# Apiculus with Apache CloudStack
+## Apiculus with Apache CloudStack
 
 Apiculus adds a layer of powerful customer lifecycle management features to
 Apache CloudStack, providing a self-service CMP (cloud management platform),
@@ -44,7 +44,7 @@ introduces a business layer that enhances the platform's capabilities.
 >
 >-[Kshitish Purohit](https://www.linkedin.com/in/kshitishpurohit/), Chief Product Officer, Apiculus
 
-# Apiculus Features
+## Apiculus Features
 
 Apiculus empowers service providers to establish a marketplace featuring a range
 of value-added services such as PaaS, IaaS, SaaS, and multi-cloud offerings.

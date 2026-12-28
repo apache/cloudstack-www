@@ -48,6 +48,7 @@ The base template for Kubernetes clusters in CloudStack has now been unified wit
 </div>
 
 <h2>UI Improvements</h2>
+
 The previous release saw a new, improved user interface experience for Apache CloudStack  – for both users and administrators. 4.16 sees many new features in that interface, all designed to make interactions with CloudStack easier.
 
 It is now possible to select multiple objects (i.e. Instances, volumes, etc) and perform actions against that bulk selection. For example, if you wish to restart 10 instances or lock 5 accounts, these types of actions can easily be done with a single click.

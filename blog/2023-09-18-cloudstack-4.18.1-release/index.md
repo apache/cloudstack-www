@@ -46,7 +46,7 @@ in March 2013.
 More information about Apache CloudStack can be found at:
 https://cloudstack.apache.org/
 
-# Documentation
+## Documentation
 
 What's new in CloudStack 4.18.1.0:
 https://docs.cloudstack.apache.org/en/4.18.1.0/releasenotes/about.html
@@ -60,7 +60,7 @@ The official installation, administration, and API documentation for
 each of the releases are available on our documentation page:
 https://docs.cloudstack.apache.org/
 
-# Downloads
+## Downloads
 
 The official source code for the 4.18.1.0 release can be downloaded
 from our downloads page:

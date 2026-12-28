@@ -15,11 +15,11 @@ slug: cloudstack_and_the_ghost_glibc
 
 <p>For those who wish to patch their running system VMs, ssh into each one and run:</p>
 
-<pre>
+```
 apt-mark hold openswan
 apt-get clean
 apt-get update && apt-get upgrade
-</pre>
+```
 
 After updating glibc, the system will need to be rebooted.
 
