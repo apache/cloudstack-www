@@ -20,7 +20,7 @@ For the technical audience, the event will offer 5 different workshops, which wi
 
 One of the most promising talks at the event is the Keynote - Bringing digital services to 1.3 billion people with CloudStack. In this talk, event attendees will learn more about Digital India - the flagship program of the Government of India with a vision to transform India into a digitally empowered society and knowledge economy, powered by Apache CloudStack.
 
-CloudStack Collaboration Conference is free to join event, open to anybody who wants to learn more about one of the most powerful Apache Software Foundation projects. The registration is open and is free: <a href="https://events.hubilo.com/cloudstack-collaboration-conference/register" target="_blank">https://events.hubilo.com/cloudstack-collaboration-conference/register</a>. The full event agenda is also already live: <a href="http://cloudstackcollab.org/#schedule" target="_blank">http://cloudstackcollab.org/#schedule</a>
+CloudStack Collaboration Conference is free to join event, open to anybody who wants to learn more about one of the most powerful Apache Software Foundation projects. The registration is open and is free: [https://events.hubilo.com/cloudstack-collaboration-conference/register](https://events.hubilo.com/cloudstack-collaboration-conference/register). The full event agenda is also already live: [http://cloudstackcollab.org/#schedule](http://cloudstackcollab.org/#schedule)
 
 Apache CloudStack is considered among the most enhanced and mature open-source cloud management platforms. Begun as a project of a start-up in 2008, the technology rapidly evolved through the years and is now a turnkey solution for cloud builders, IaaS providers, telcos and enterprises.
 

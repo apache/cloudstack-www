@@ -22,7 +22,7 @@ CloudStack European User Group is a get-together for the European CloudStack Com
 
 <strong>Call for Presentations</strong>
 
-The Call for Presentations is also open. We encourage you to submit your session early, to maximise the chance of it being accepted. Also, please keep in mind sessions are expected to be held in-person. Click here to submit your session proposal - <a href="https://bit.ly/3GYagEE">https://bit.ly/3GYagEE</a>
+The Call for Presentations is also open. We encourage you to submit your session early, to maximise the chance of it being accepted. Also, please keep in mind sessions are expected to be held in-person. Click here to submit your session proposal - [https://bit.ly/3GYagEE](https://bit.ly/3GYagEE)
 
 <strong>Who is the Conference for?</strong>
 
