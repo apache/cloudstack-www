@@ -55,7 +55,7 @@ the roadmap, including enhancements in UI/UX, support for
 containerized workloads, and improvements in scalability and
 automation.
 
-[![](Giles.png "What's New and What's Coming - slides")](https://www.slideshare.net/slideshow/cloudstack-euug-may-2025-introduction-101-giles-sirett-pdf/279333961)
+[![](Giles.png "What’s New and What’s Coming - slides")](https://www.slideshare.net/slideshow/cloudstack-euug-may-2025-introduction-101-giles-sirett-pdf/279333961)
 
 ## Storage Setup for LINSTOR/DRBD/CloudStack, [Rene Peinthor](https://github.com/rp-), [LINBIT](https://linbit.com/)
 

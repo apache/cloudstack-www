@@ -6,7 +6,7 @@ authors: [jamie]
 slug: cseug-2025-london
 ---
 
-[![](banner.png "CloudStack European User Group autumn'25")](https://www.eventbrite.com/e/autumn-edition-cloudstack-european-user-group-2025-tickets-1366848914899?aff=oddtdtcreator)
+[![](banner.png "CloudStack European User Group autumn’25")](https://www.eventbrite.com/e/autumn-edition-cloudstack-european-user-group-2025-tickets-1366848914899?aff=oddtdtcreator)
 
 We’re pleased to announce the Autumn 2025 edition of the CloudStack European User Group (CSEUG), taking place on September 18th at [Events @ No.6](https://tinyurl.com/mr26j2s5) in the City of London.
 

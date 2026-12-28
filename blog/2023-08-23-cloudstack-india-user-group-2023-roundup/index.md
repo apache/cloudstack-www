@@ -40,7 +40,7 @@ the ever-growing Engineering Team.
 
 ### What's Coming in CloudStack 4.19, Abhishek Kumar
 
-[![](whats-new-4.19.png "What's New in ACS 4.19")](https://www.youtube.com/watch?v=TdFFW0dL9io)
+[![](whats-new-4.19.png "What’s New in ACS 4.19")](https://www.youtube.com/watch?v=TdFFW0dL9io)
 
 <iframe src="https://www.slideshare.net/slideshow/embed_code/key/q10q4hkRSULcD" width="100%" height="400" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen> </iframe><br/>
 <strong> <a href="https://www.slideshare.net/ShapeBlue/whats-coming-in-cloudstack-419" title="What's Coming in CloudStack 4.19" target="_blank">Open in SlideShare</a></strong>
