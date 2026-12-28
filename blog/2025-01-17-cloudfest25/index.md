@@ -26,17 +26,17 @@ Apache CloudStack is driving innovation in cloud computing.
 <div className="row">
 <div className="col col--4">
 
-![](ACSbusinessmen.png "ACS CEOs" class="blog-image")
+![](ACSbusinessmen.png "ACS CEOs")
 
 </div>
 <div className="col col--4">
 
-![](standbusy.jpg "The stand being busy" class="blog-image")
+![](standbusy.jpg "The stand being busy")
 
 </div>
 <div className="col col--4">
 
-![](standcrew.jpg "The stand with crew" class="blog-image")
+![](standcrew.jpg "The stand with crew")
 
 </div>
 </div>
@@ -55,7 +55,7 @@ Click the button below to redeem a free pass, worth €499 EUR!
 
 <div class="col col--3">
 
-![](ticket.png "a free pass for the cloudstack team" class="blog-image")
+![](ticket.png "a free pass for the cloudstack team")
 
 </div>
 </div>

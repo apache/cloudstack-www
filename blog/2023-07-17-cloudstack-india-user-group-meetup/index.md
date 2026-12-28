@@ -38,7 +38,7 @@ community, and gain recognition in the cloud computing industry.
 <br/>
 <br/>
 
-# A Note from Our VP
+## A Note from Our VP
 
 ![](vp.png "VP Apache CloudStack")
 >“CloudStack meetups allow our community of users, contributors, vendors and
@@ -52,7 +52,7 @@ community, and gain recognition in the cloud computing industry.
 >
 >-&nbsp;[Rohit Yadav](https://www.linkedin.com/in/rohityadavcloud/), PMC Chair and VP Apache CloudStack
 
-# Agenda
+## Agenda
 
 - 12:00 PM – 1.00 PM: Pizzas, Networking and Registration
 - 1:00 PM – 1:15 PM: Welcome and State of Apache CloudStack Community, Rohit Yadav, VP Apache CloudStack

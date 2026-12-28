@@ -47,7 +47,7 @@ of new features and bug fixes, please refer to the release notes.
 <br/>
 <br/>
 
-# Downloads and Documentation
+## Downloads and Documentation
 
 The official source code for CloudMonkey v6.6.0 can be downloaded from:
 https://cloudstack.apache.org/downloads.html

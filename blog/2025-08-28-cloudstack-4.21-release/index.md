@@ -91,7 +91,7 @@ https://www.shapeblue.com/packages/
 <div className="row">
 <div className="col col--3">
 
-![](/img/Suresh.jpg "Suresh Anaparti" class="blog-image")
+![](/img/Suresh.jpg "Suresh Anaparti")
 
 </div>
 <div className="col col--9">

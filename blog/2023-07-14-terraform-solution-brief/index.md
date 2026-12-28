@@ -26,7 +26,7 @@ HashiCorp Terraform helps organizations improve productivity, reduce risk, and
 increase business velocity as they integrate cloud into their IT environments.
 According to them, it improves IT Ops productivity up to 75%.
 
-# Apache CloudStack and Terraform Integration
+## Apache CloudStack and Terraform Integration
 
 Terraform relies on a set of plugins known as Providers in order to provision or
 manage resources and cloud services. As part of the integration of Terraform and
@@ -58,7 +58,7 @@ There are two main working components here:
 >
 >-[Tamara Muryshkin](https://www.linkedin.com/in/muryshkin/), Enterprise Service Manager at Fraunhofer-Gesellschaft
 
-# [About Terraform](https://www.terraform.io/)
+## [About Terraform](https://www.terraform.io/)
 
 Terraform is an **open-source infrastructure as code software tool** that provides a
 consistent CLI workflow to **manage hundreds of cloud services**. Terraform codifies

@@ -27,7 +27,7 @@ Below you can find the session recordings and slides from the user group.
 
 <br/> <br/>
 
-# Sessions
+## Sessions
 
 ## CloudStack 101: The Best Way to Build Your Private Cloud, [Rohit Yadav](https://www.linkedin.com/in/rohityadavcloud/)
 

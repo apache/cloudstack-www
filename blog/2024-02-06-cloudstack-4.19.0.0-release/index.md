@@ -40,7 +40,7 @@ The official installation, administration and API documentation for each of the 
 are available on our documentation page:
 https://docs.cloudstack.apache.org/en/4.19.0.0/installguide
 
-# Downloads
+## Downloads
 
 The official source code for the 4.19.0.0 release can be downloaded from our downloads page:
 https://cloudstack.apache.org/downloads.html
@@ -55,12 +55,12 @@ Apache CloudStack download page, and can be found at:
 - https://download.cloudstack.org/ubuntu/dists/
 - https://www.shapeblue.com/cloudstack-packages/
 
-#  A Word from the Community
+##  A Word from the Community
 
 <div className="row">
 <div className="col col--3">
 
-![](rohit.png "Rohit Yadav" class="blog-image")
+![](rohit.png "Rohit Yadav")
 
 </div>
 <div className="col col--9">
@@ -79,7 +79,7 @@ more!"</em>
 <div className="row">
 <div className="col col--3">
 
-![](abhishek.png "Abhishek Kumar" class="blog-image")
+![](abhishek.png "Abhishek Kumar")
 
 </div>
 <div className="col col--9">

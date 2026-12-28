@@ -4,7 +4,7 @@ title: Apache CloudStack Weekly News - 4 September 2013
 
 slug: apache_cloudstack_weekly_news_42
 ---
-            <p>Welcome back to another exciting issue of the <a href="http://cloudstack.apache.org" class="external-link" rel="nofollow">Apache CloudStack</a> Weekly News. This week, 4.2.0 enters it's fourth round of voting, we welcome several new committers and look at some of the major discussions on the Apache CloudStack mailing lists, and much more. </p>
+<p>Welcome back to another exciting issue of the <a href="http://cloudstack.apache.org" class="external-link" rel="nofollow">Apache CloudStack</a> Weekly News. This week, 4.2.0 enters it's fourth round of voting, we welcome several new committers and look at some of the major discussions on the Apache CloudStack mailing lists, and much more. </p>
 
 
 <h3><a name="ApacheCloudStackWeeklyNews-4September2013-MajorDiscussions"></a>Major Discussions</h3>

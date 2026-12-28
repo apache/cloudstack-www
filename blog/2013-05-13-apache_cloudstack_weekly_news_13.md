@@ -53,7 +53,7 @@ slug: apache_cloudstack_weekly_news_13
 <ul>
 	<li>Chiradeep has created <a href="https://github.com/chiradeep/stackmate" class="external-link" rel="nofollow">Stackmate</a>, a tool to execute CloudFormation templates against CloudStack, and <a href="http://cloudierthanthou.wordpress.com/2013/04/26/stackmate-execute-cloudformation-templates-on-cloudstack/" class="external-link" rel="nofollow">wrote a great post about it</a>.</li>
 	<li><a href="http://www.chipchilders.com/blog/2013/4/29/where-is-apache-cloudstack-410.html" class="external-link" rel="nofollow">Where is Apache CloudStack 4.1.0?</a> &#45; Chip wrote a post talking about the 4.1.0 release status.</li>
-	<li>Tariq Iqbal shared some Google trends on the Cloud OpenSource communities: Interesting Google trends data on the CloudStack, OpenStack and Eucalyptus: <a href="http://www.google.com/trends/explore#cat=0-5&amp;q=openstack%2C%20cloudstack%2C%20eucalyptus&amp;date=4%2F2011%2025m&amp;cmpt=q" class="external-link" rel="nofollow">http://www.google.com/trends/explore#cat=0-5&amp;q=openstack%2C%20cloudstack%2C%20eucalyptus&amp;date=4%2F2011%2025m&amp;cmpt=q</a></li>
+	<li>Tariq Iqbal shared some Google trends on the Cloud OpenSource communities: Interesting Google trends data on the CloudStack, OpenStack and Eucalyptus: <a href="http://www.google.com/trends/explore#cat=0-5&q=openstack%2C%20cloudstack%2C%20eucalyptus&date=4%2F2011%2025m&cmpt=q" class="external-link" rel="nofollow">http://www.google.com/trends/explore#cat=0-5&q=openstack%2C%20cloudstack%2C%20eucalyptus&date=4%2F2011%2025m&cmpt=q</a></li>
 </ul>
 
 

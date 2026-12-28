@@ -47,7 +47,7 @@ Gain insights from community members Swen Brüseke and Ivet Petrova as they refl
 <div className="row">
 <div className="col col--3">
 
-![](swen.png "Swen Brüseke" class="blog-image")
+![](swen.png "Swen Brüseke")
 
 </div>
 <div className="col col--9">
@@ -62,7 +62,7 @@ Gain insights from community members Swen Brüseke and Ivet Petrova as they refl
 <div className="row">
 <div className="col col--3">
 
-![](/img/ivet.png "Ivet Petrova" class="blog-image")
+![](/img/ivet.png "Ivet Petrova")
 
 </div>
 <div className="col col--9">

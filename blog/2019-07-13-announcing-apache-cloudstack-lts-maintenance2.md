@@ -14,7 +14,7 @@ More information about Apache CloudStack can be found at:
 
 http://cloudstack.apache.org/
 
-# Documentation
+## Documentation
 
 The 4.11.3.0 release notes include a full list of issues fixed:
 http://docs.cloudstack.apache.org/en/4.11.3.0/releasenotes/fixed_issues.html
@@ -25,7 +25,7 @@ http://docs.cloudstack.apache.org/en/4.11.3.0/upgrading/index.html
 The official installation, administration and API documentation for each of the releases are available on our documentation page:
 http://docs.cloudstack.apache.org/
 
-# Downloads
+## Downloads
 
 The official source code for the 4.11.3.0 release can be downloaded from our downloads page:
 http://cloudstack.apache.org/downloads.html

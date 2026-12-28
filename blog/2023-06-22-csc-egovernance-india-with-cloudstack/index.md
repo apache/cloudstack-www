@@ -16,7 +16,7 @@ to citizens in rural and remote areas of the country.
 
 <!-- truncate -->
 
-# CSC e-Governance India with CloudStack
+## CSC e-Governance India with CloudStack
 
 In order to access these services, [CSC E-Governance India](https://csc.gov.in/)
 chose CloudStack to underpin the delivery and build a government community cloud
@@ -37,7 +37,7 @@ month across the country. All this is looked after by a team of just 20 staff.
 >
 >-[Abhishek Ranjan](https://www.linkedin.com/in/abhishekranjan/), former CTO of CSC e-Governance India
 
-# CloudStack infrastructure supports 5X growth in 7 years
+## CloudStack infrastructure supports 5X growth in 7 years
 
 ![](csc.png "CSC")
 

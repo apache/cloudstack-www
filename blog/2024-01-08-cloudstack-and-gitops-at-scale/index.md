@@ -9,7 +9,7 @@ slug: cloudstack-and-gitops-at-scale
 [![](banner.jpg "CSC")](/blog/cloudstack-and-gitops-at-scale)
 
 
-# CloudStack and GitOps at Enterprise Scale – The Success of AT&T
+## CloudStack and GitOps at Enterprise Scale – The Success of AT&T
 
 AT&T is a provider of telecommunications, media, and technology
 services. The company offers wireless communications, data/broadband

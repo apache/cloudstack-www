@@ -74,7 +74,7 @@ Apache CloudStack is an open-source software system designed to deploy and manag
 
 More information about Apache CloudStack can be found at: https://cloudstack.apache.org/
 
-# Documentation
+## Documentation
 
 What's new in CloudStack 4.23.0.0: https://docs.cloudstack.apache.org/en/4.23.0.0/releasenotes/about.html
 
@@ -82,7 +82,7 @@ The 4.23.0.0 release notes include a full list of issues fixed, as well as upgra
 
 The official installation, administration, and API documentation for each of the releases are available on our documentation page: https://docs.cloudstack.apache.org/
 
-# Downloads
+## Downloads
 
 The official source code for the 4.23.0.0 release can be downloaded from our downloads page:
 
@@ -98,12 +98,12 @@ https://download.cloudstack.org/ubuntu/dists/
 https://download.cloudstack.org/debian/dists/
 https://www.shapeblue.com/cloudstack-packages/
 
-# A Word from the Community
+## A Word from the Community
 
 <div className="row">
 <div className="col col--3">
 
-![](/img/authors/dahn.png "Daan Hoogland" class="blog-image")
+![](/img/authors/dahn.png "Daan Hoogland")
 
 </div>
 <div className="col col--9">
@@ -116,7 +116,7 @@ https://www.shapeblue.com/cloudstack-packages/
 <div className="row">
 <div className="col col--3">
 
-![](/img/authors/weizhou.jpg "Wei Zhou" class="blog-image")
+![](/img/authors/weizhou.jpg "Wei Zhou")
 
 </div>
 <div className="col col--9">
@@ -131,7 +131,7 @@ I'd like to thank all the contributors and committers who worked together to del
 <div className="row">
 <div className="col col--3">
 
-![](/img/authors/fabricio.jpeg "Fabricio Duarte" class="blog-image")
+![](/img/authors/fabricio.jpeg "Fabricio Duarte")
 
 </div>
 <div className="col col--9">

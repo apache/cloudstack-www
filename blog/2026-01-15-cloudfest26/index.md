@@ -39,7 +39,7 @@ Click the button below to redeem a free pass, worth €499 EUR!
 
 <div class="col col--3">
 
-![](StandardPass.png "a free pass for the cloudstack team" class="blog-image")
+![](StandardPass.png "a free pass for the cloudstack team")
 
 </div>
 </div>

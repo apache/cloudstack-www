@@ -5,7 +5,7 @@ tags: [announcement]
 authors: [ivet]
 slug: apache-cloudstack-4-17-release
 ---
-*The Apache Software Foundation Announces Apache**&reg;** CloudStack**&reg;** v4.17*<br />
+*The Apache Software Foundation Announces Apache&reg; CloudStack&reg; v4.17*<br />
 
 Apache CloudStack 4.17.0.0 is a 4.17 LTS release with 383 new features, improvements and bug fixes since 4.16, including 16 major new features. Some of the highlights include:
 

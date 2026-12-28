@@ -22,11 +22,11 @@ provider plugin.
 
 <!-- truncate -->
 
-# Documentation
+## Documentation
 
 https://docs.cloudstack.apache.org/en/latest/plugins/cloudstack-kubernetes-provider.html
 
-# Downloads
+## Downloads
 
 The official source code for the v1.1.0 release can be downloaded from
 the downloads page:

@@ -60,7 +60,7 @@ Our meetups attendees benefit from catching up with the latest developments in t
 </div>
 <div className="col col--3">
 
-![](Rohit.png "Rohit Yadav" class="blog-image")
+![](Rohit.png "Rohit Yadav")
 
 </div>
 </div>

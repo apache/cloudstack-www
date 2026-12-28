@@ -38,12 +38,12 @@ before upgrading.
 
 <!-- truncate -->
 
-# Documentation
+## Documentation
 
 * https://github.com/apache/cloudstack-kubernetes-provider/blob/v1.3.0/README.md
 * https://docs.cloudstack.apache.org/en/latest/plugins/cloudstack-kubernetes-provider.html
 
-# Downloads
+## Downloads
 
 The official source code for the v1.3.0 release can be downloaded from
 the downloads page:

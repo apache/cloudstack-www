@@ -25,7 +25,7 @@ able to attend.
 
 <!-- truncate -->
 
-# Sessions
+## Sessions
 
 [**Welcome, Giles Sirett**
 ![](welcome.png)](https://www.youtube.com/watch?v=K6AZrM85q9I&list=PLnIKk7GjgFlZtSvP7zSXDKr-r5qLCKCFd&index=3)

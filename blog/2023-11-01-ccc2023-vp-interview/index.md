@@ -96,7 +96,7 @@ CloudStack in a direction with respect to a feature or their roadmap or business
 strategy.”*
 
 **Do you believe that open-source technologies will become more prevalent
-among MSP’s and enterprises? If so, why? **
+among MSP’s and enterprises? If so, why?**
 
 *“Yes, I believe so. Any open-source project would have a community around it
 and that it is easy to get access its the source code, modify and

@@ -26,7 +26,7 @@ its students in the last years. We believe that young talents should be led in
 their open-source journey and projects shall be willing to help them learn and
 develop new skills and knowledge.
 
-# A Word From this Year’s Participant and Mentor
+## A Word From this Year’s Participant and Mentor
 
 ![](ayush.png "Ayush")
 
@@ -49,7 +49,7 @@ develop new skills and knowledge.
 >
 >-&nbsp;[Nicolas Vazquez](https://www.linkedin.com/in/nvazquezuy/), GSoC 2023 Mentor
 
-# The Impact of GSoC on Open-source Technologies
+## The Impact of GSoC on Open-source Technologies
 
 In 2023, the Google Summer of Code (GSoC) program made a resounding impact on
 the world of open-source software development. With an impressive participation
@@ -64,7 +64,7 @@ spending between 50 to 150 hours guiding over 20,000 contributors since 2005. In
 2023, this tradition continued with 168 mentoring organizations and a staggering
 1,950 mentors supporting the program.
 
-# A Preview of the Work Completed by GSoC Students
+## A Preview of the Work Completed by GSoC Students
 
 This year, Ayush worked on adding implementation of import/export instances to
 the KVM hypervisor. The unmanaging instance feature is only available for the

@@ -77,7 +77,7 @@ Several new networking capabilities such as IPv6 support, fully routed Virtual R
 
 <a href="https://www.youtube.com/watch?v=vXmEF2Z0aXI&t=26s" target="_blank"><img src="/img/imported/181fe059-5a04-47ee-ac66-93dcbefba7a8" alt="kaloyan.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/wM9jOM06FETpIm" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/wM9jOM06FETpIm" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <div><strong>About Kaloyan Kotlarski:</strong></div>
 <div>Kaloyan Kotlarski is a system administrator in StorPools' support team. He's been in the company for two years. He's responsible for building CI/CD automation and helping clients integrate StorPool Storage in their cloud deployments.</div>
@@ -127,7 +127,7 @@ In this talk, Wei looks at the new VM autoscaling functionality in CloudStack (d
 
 <a href="https://www.youtube.com/watch?v=61TOECZJWog&t=24s" rel="noopener noreferrer" target="_blank"><img src="/img/imported/4498faca-c7d8-4985-b79b-052489c98d9c" alt="abhishek.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/DtlETy3jNBPmvJ" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/DtlETy3jNBPmvJ" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About Abhishek Kumar: </strong>
 
@@ -141,7 +141,7 @@ This talk is for ISPs looking to bill CloudStack resources, and for software dev
 
 <a href="https://www.youtube.com/watch?v=dnWChu6MROo" rel="noopener noreferrer" target="_blank"><img src="/img/imported/37114c5b-b767-4d78-9c84-6724bc73fb20" alt="shiv.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/1bxeVTh7wVCFho" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/1bxeVTh7wVCFho" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About K B Shiv Kumar:</strong>
 
@@ -160,7 +160,7 @@ In this talk, David compares the two different technologies, their use cases and
 
 <a href="https://www.youtube.com/watch?v=BNng6ZPImNo&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=12" rel="noopener noreferrer" target="_blank"><img src="/img/imported/efcae191-bbc9-4ccc-9a8e-eadba3baab61" alt="Screenshot 2023-01-06 at 15.10.33.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/59Qrb9wJIPv9nF" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start"></span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/59Qrb9wJIPv9nF" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 <div>
 
 <strong>About David Jumani:</strong>
@@ -175,7 +175,7 @@ This session was an interactive session on extending Apache CloudStack with LINS
 
 <a href="https://www.youtube.com/watch?v=i3rEaBwLQVI&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=13&t=13s" rel="noopener noreferrer" target="_blank"><img src="/img/imported/c439ef38-374c-4185-b0b7-c50c71289308" alt="yusuf.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/iKCjeGyBHV942p" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/iKCjeGyBHV942p" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 <strong>About Yusuf Yıldız:</strong>
 <div>Yusuf Yıldız, Solutions Architect. After many years spending hands on experience for system and storage management, Yusuf started to work as a Solution Architect at LINBIT 3 years ago. His main focus is customer success and contributing to product development and testing. As part of the solution architects team, he is one of the backbone and supporters of the sales team.</div>
 <div></div>
@@ -186,7 +186,7 @@ Amazon EKS Anywhere is a deployment option for Amazon EKS that enables customers
 <a href="https://www.youtube.com/watch?v=BqySTVS0o2c&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=14&t=163s" rel="noopener noreferrer" target="_blank"><img src="/img/imported/e0c438b3-ad68-47d6-962a-ef185501e4ef" alt="Screenshot 2023-01-06 at 15.17.15.png" width="750" height="393" /></a>
 
 <div ></div>
-<div><iframe  src="https://www.slideshare.net/slideshow/embed_code/key/3tSJb9HVS6v6hN" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe></div>
+<div><iframe  src="https://www.slideshare.net/slideshow/embed_code/key/3tSJb9HVS6v6hN" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
 
 <div><strong>About the speakers:</strong>
 Vipin Mohan is a Principal Product Manager in the Kubernetes team at Amazon Web Services. He enjoys building products and delivering delightful customer experiences. Outside of work, he loves reading about financial investing and entrepreneurship and exploring the world through the eyes of his two kids.</div>
@@ -216,7 +216,7 @@ In this talk, Nicolas introduces a new model for console access to instances in 
 
 <a href="https://www.youtube.com/watch?v=AViBkapPTK4&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=16&t=1ss" rel="noopener noreferrer" target="_blank"><img src="/img/imported/95bb19e3-d710-4cce-92a9-63df9983e850" alt="Screenshot 2023-01-10 at 09.25.52 1.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/dso2DQLjmTnBaH" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/dso2DQLjmTnBaH" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About Nicolas Vazquez:</strong>
 
@@ -231,7 +231,7 @@ any business projects (CRM, ERP, etc) are using proprietary cloud solutions that
 
 <a href="https://www.youtube.com/watch?v=ta4bQ1-DUw0&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=17&t=6s" rel="noopener noreferrer" target="_blank"><img src="/img/imported/dd59ea36-159c-4cc5-9641-a8ee200151de" alt="Screenshot 2023-01-10 at 11.22.11.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/sDFvYJ7wTYentK" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/sDFvYJ7wTYentK" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About the speakers:</strong>
 
@@ -263,7 +263,7 @@ Learn more about the Implementation and use of Apache CloudStack at NTT DATA Bus
 
 <a href="https://www.youtube.com/watch?v=jL4sQoFF3CY&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=18" rel="noopener noreferrer" target="_blank"><img src="/img/imported/226343c5-4eb9-4ae4-84e9-746ec6cf320d" alt="Screenshot 2023-01-10 at 11.27.57.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/CZZYJBo4XFsJtS" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/CZZYJBo4XFsJtS" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About Andre Walter:</strong>
 
@@ -277,7 +277,7 @@ In this talk, Vladi looks at the new Volume encryption option (due in CloudStack
 
 <a href="https://www.youtube.com/watch?v=92mtFk4XMaY&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=19" rel="noopener noreferrer" target="_blank"><img src="/img/imported/14788ebe-fdb1-4895-8838-3890aaee79d3" alt="Screenshot 2023-01-10 at 11.31.46.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/dBZcOPO6INQ1Ye" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/dBZcOPO6INQ1Ye" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 <div ><strong>About Vladimir Petrov:</strong></div>
 <div>Vladimir Petrov is a QA engineer with more than 20 years of experience in the IT field. He is using and testing Apache CloudStack for almost 3 years now. Currently working as a QA Engineer in ShapeBlue.</div>
 <div></div>
@@ -288,7 +288,7 @@ In this talk, Vladi looks at the new Volume encryption option (due in CloudStack
 
 <a href="https://www.youtube.com/watch?v=045dkTHlcf8&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=20" rel="noopener noreferrer" target="_blank"><img src="/img/imported/f4e2c5db-8664-497c-bf2e-835276fb0595" alt="Screenshot 2023-01-10 at 11.34.50.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/vvBEIU8sivkvjF" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/vvBEIU8sivkvjF" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About the speakers:</strong>
 
@@ -306,7 +306,7 @@ Backroll is not only a production-grade KVM backup solution. It is also being in
 
 <a href="https://www.youtube.com/watch?v=SuHy8vtj7mw&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=21" rel="noopener noreferrer" target="_blank"><img src="/img/imported/181660e1-d093-4892-909a-e29a780ac602" alt="Screenshot 2023-01-10 at 11.37.42.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/2ewme3mjI4KyL5" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/2ewme3mjI4KyL5" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 <div><strong>About the speakers:</strong></div>
 <div>Grégoire is a software architect who spends most of his time designing infrastructure applications and CRM systems, on-premise or multi-cloud based. He’s been using Apache CloudStack for many years, and likes to keep knowledge and data outside black-boxes Father of 4 children, you can meet him in Southern Brittany, sailing Hobbie Cat or supporting Lorient football club at Moustoir stadium.</div>
 
@@ -324,7 +324,7 @@ Pierre is in charge of Backroll integration inside CloudStack. Pierre has a prov
 
 <a href="https://www.youtube.com/watch?v=xEWjocVhzno&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=22" rel="noopener noreferrer" target="_blank"><img src="/img/imported/3a720046-c093-4636-83bb-e48f4f64da92" alt="Screenshot 2023-01-10 at 11.41.03.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/a81uXODtt3KItT" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/a81uXODtt3KItT" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 <div ><strong>About Phillip Reisner:</strong></div>
 <div>Philipp Reisner is one of the founders and CEO of LINBIT in Vienna/Austria. He holds a Dipl.-Ing. (comparable to MSc) degree in computer science from Technical University in Vienna. His professional career has been dominated by developing DRBD, a storage replication software for Linux. While in the early years (2001) this was writing kernel code, today he leads a company of 30 employees with locations in Austria and the USA. LINBIT is an Open Source company offering enterprise-level support subscriptions for its Open Source technologies.</div>
 <div></div>
@@ -335,7 +335,7 @@ Pierre is in charge of Backroll integration inside CloudStack. Pierre has a prov
 
 <a href="https://www.youtube.com/watch?v=tDDoxFwhIvw&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=23" rel="noopener noreferrer" target="_blank"><img src="/img/imported/42398084-c5f1-40a7-90f2-74ef658440d3" alt="Screenshot 2023-01-10 at 11.43.57.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/Fuq8qNUVR2FP4" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/Fuq8qNUVR2FP4" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About Daan Hoogland:</strong>
 
@@ -349,7 +349,7 @@ Every cloud service provider wants to boost their sales, but how? With the help 
 
 <a href="https://www.youtube.com/watch?v=T_nhzY3-QZs&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=24" target="_blank"><img src="/img/imported/6b18b8d7-3faf-4f2d-87cc-2ea5686f305e" alt="Screenshot 2023-01-10 at 11.46.25.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/hLfHYS9nzHSnt9" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/hLfHYS9nzHSnt9" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 <div ><strong>About Saurabh Rapatwar:</strong></div>
 <div>Saurabh is a leader, an innovator, and a technology pioneer with more than 13 years of experience in the SaaS, IaaS, and technology domains. He is the CEO of Stack Console, a cloud management platform built on top of Apache CloudStack for datacenters and web hosting providers.</div>
 <div></div>
@@ -360,7 +360,7 @@ Every cloud service provider wants to boost their sales, but how? With the help 
 
 <a href="https://www.youtube.com/watch?v=eNLSmnzpMr4&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=25" rel="noopener noreferrer" target="_blank"><img src="/img/imported/2fc24938-1eb0-45ed-8731-a7bf850935f0" alt="Screenshot 2023-01-10 at 11.49.54.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/LGb1mCtsMuhRuB" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/LGb1mCtsMuhRuB" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 <div ><strong>About Kshitish Purohit:</strong></div>
 <div>Kshitish is the Co-Founder and Chief Product Officer at IndiQus. Kshitish has over 15 years of experience in the user experience, product management and startup domains, and has been an entrepreneur for all his career. Kshitish is also a trail and mountain athlete, and can be found exploring and mapping new trails, or running a mountain race, when not working.</div>
 <div></div>
@@ -376,7 +376,7 @@ Every cloud service provider wants to boost their sales, but how? With the help 
 
 <a href="https://www.youtube.com/watch?v=mA0K4NcY8OA&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=27" rel="noopener noreferrer" target="_blank"><img src="/img/imported/e0c156ba-002d-4c25-99ba-53c1de9f297d" alt="Screenshot 2023-01-10 at 11.56.53.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/sTrbIGSVNrSpdn" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/sTrbIGSVNrSpdn" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About Venko Moyankov:</strong>
 
@@ -390,7 +390,7 @@ In this session, we examine how enterprises are realising that Hyperscaler cloud
 
 <a href="https://www.youtube.com/watch?v=EyUeqtE9-i4&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=28" target="_blank"><img src="/img/imported/906ffba3-5523-4ff4-b65c-684153977ac9" alt="Screenshot 2023-01-10 at 11.59.13.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/HMm5QHTj33LbNT" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/HMm5QHTj33LbNT" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 <div ><strong>About Sunando Bhattacharya :</strong></div>
 <div>Sunando is the Co-Founder and CEO at IndiQus Technologies. With over 20 years of experience in the internet, telecom and cloud domains, Sunando drives the overall business vision at IndiQus. Outside of work, Sunando is a motorcycle enthusiast who rides along the highways and high mountain roads of India.</div>
 
@@ -404,7 +404,7 @@ A first look at some of the work-in-progress features due in the upcoming CloudS
 
 <a href="https://www.youtube.com/watch?v=8Ep9_WXi10Q&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=30" rel="noopener noreferrer" target="_blank"><img src="/img/imported/674d0427-79b8-44bc-ae9a-660e4e70072d" alt="bobby.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/mxXDohqMIMIiLt" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/mxXDohqMIMIiLt" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About Boris Stoyanov:</strong>
 
@@ -418,7 +418,7 @@ Setting up and operating a public cloud that is not only hyperscale-grade, but c
 
 <a href="https://www.youtube.com/watch?v=RzQRpg6HKRY&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=31" rel="noopener noreferrer" target="_blank"><img src="/img/imported/b3271841-0529-496e-bf4a-50297c8e79d7" alt="Screenshot 2023-01-10 at 12.05.08.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/uEZF2jj71IRVS3" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/uEZF2jj71IRVS3" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About the speakers:</strong>
 
@@ -436,7 +436,7 @@ Each CloudStack update is a critical process to prevent production issues. At DI
 
 <a href="https://www.youtube.com/watch?v=0IckKZK7_YA&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=32" rel="noopener noreferrer" target="_blank"><img src="/img/imported/36d7634f-ad64-49e2-bb9d-0909bb28ae80" alt="magali.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/NMQzpIKDQ6fwVs" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start"></span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/NMQzpIKDQ6fwVs" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 <div ><strong>About the speakers:</strong></div>
 <div>Magali Pervan - Senior Scrumaster, DIMSI partner, Magali is in charge of agility at DIMSI. She helps all project teams to work together in a smooth and efficient atmosphere When not delivering projects on track and on time, she loves traveling around the world to discover other cultures.</div>
 <div>
@@ -450,7 +450,7 @@ CloudStack’s VM placement policies don’t fit the current need of the industr
 
 <a href="https://www.youtube.com/watch?v=Cd00S3d5rBY&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=33" rel="noopener noreferrer" target="_blank"><img src="/img/imported/7afccd2a-544a-479e-be58-e22e9e5de427" alt="sina.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/asGCivOi2s0RC2" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start"></span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/asGCivOi2s0RC2" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About Sina Kashipazha:</strong>
 
@@ -464,7 +464,7 @@ As many organizations prefer the freedom of open-source Apache CloudStack to com
 
 <a href="https://www.youtube.com/watch?v=dJEf3y-embs&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=34" rel="noopener noreferrer" target="_blank"><img src="/img/imported/ba53e1d0-ddfd-4162-9b5a-4d82a43bab90" alt="andrija.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/3sXvumVhWR3jaJ" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/3sXvumVhWR3jaJ" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About Andrija Panic:</strong>
 
@@ -496,7 +496,7 @@ And discusses the future roadmap of VR and related next-gen networking features,
 
 <a href="https://www.youtube.com/watch?v=NFphf0CyBYs&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=35" rel="noopener noreferrer" target="_blank"><img src="/img/imported/a5a969e5-4a6d-4fb3-b64a-e4be2e33e8b7" alt="rohit.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/oPPmy5LD2IyGP8" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start"></span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/oPPmy5LD2IyGP8" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About Rohit Yadav:</strong>
 
@@ -510,7 +510,7 @@ This talk involved a demo of the Tungsten Fabric Plugin and details what the imp
 
 <a href="https://www.youtube.com/watch?v=AHWH-kZmjfU&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=36" rel="noopener noreferrer" target="_blank"><img src="/img/imported/8fffab61-bb89-44b3-b934-e1670583eb4b" alt="sven.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/i8jygpf535JEVv" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/i8jygpf535JEVv" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About Sven Vogel:</strong>
 
@@ -524,7 +524,7 @@ As of today, CloudStack-Terraform Provider v0.4.0 supports 25 resource types, an
 
 <a href="https://www.youtube.com/watch?v=WdA2epTfu7k&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=37" rel="noopener noreferrer" target="_blank"><img src="/img/imported/0342b432-2672-49e4-bbd7-7578536d720a" alt="Daman.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/f8FIToyKAkVfCD" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start">﻿</span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/f8FIToyKAkVfCD" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 <div ><strong>About Daman Arora:</strong></div>
 <div>Daman Arora is a GSoC 2022 student, as well as an Apache CloudStack Contributor.</div>
 <div></div>
@@ -535,7 +535,7 @@ As of today, CloudStack-Terraform Provider v0.4.0 supports 25 resource types, an
 
 <a href="https://www.youtube.com/watch?v=szYm6P1DKdM&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=38" rel="noopener noreferrer" target="_blank"><img src="/img/imported/41ba68f1-b97c-4720-b290-019401fd48c4" alt="Will.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/ctlYOgQfCjwGTO" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start"></span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/ctlYOgQfCjwGTO" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <strong>About the speakers:</strong>
 
@@ -551,7 +551,7 @@ In this talk, Rafi shares the vision of StackBill and how they simplified cloud 
 
 <a href="https://www.youtube.com/watch?v=avGJLrOCVu0&list=PLnIKk7GjgFlYcKNbhYSgWGbJ8nJ0g496V&index=39" rel="noopener noreferrer" target="_blank"><img src="/img/imported/4f33a5fd-515f-4b21-8500-0e1bdfe9b264" alt="Rafi.png" width="750" height="393" /></a>
 
-<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/BTGbkhqCpZgY8d" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark"  class="mce_SELRES_start"></span> </iframe>
+<iframe  src="https://www.slideshare.net/slideshow/embed_code/key/BTGbkhqCpZgY8d" width="854" height="712" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 
 <div ><strong>About Rafi Md:</strong>
 

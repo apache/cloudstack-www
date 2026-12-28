@@ -24,7 +24,7 @@ with free entry to anybody adopting or interested in the open-source technology.
 
 <!-- truncate -->
 
-# What to Expect
+## What to Expect
 
 For those new to the new community, CCC is a hybrid event aimed at developers,
 operators and users to discuss and evolve the open-source software project, its
@@ -33,7 +33,7 @@ CloudStack family, community leaders, project members and contributors. To get
 an idea of previous sessions held, feel free to read last’s year event [roundup
 blog](https://cloudstack.apache.org/blog/cloudstack-collaboration-conference-2022-roundup).
 
-# Call for Speakers
+## Call for Speakers
 
 The event team is currently accepting session proposals, providing you the
 opportunity to host your own session on the global stage. If you have a story
@@ -44,7 +44,7 @@ or integration, security, scalability, multi-cloud, [submit your talk now!](http
 <br/>
 <br/>
 
-# Sponsorship Opportunity
+## Sponsorship Opportunity
 
 The CloudStack Collaboration Conference stands as the premier global event for
 CloudStack and open-source cloud enthusiasts. This powerful platform is adopted

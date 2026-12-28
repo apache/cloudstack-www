@@ -48,7 +48,7 @@ own infrastructure.
 We’re pleased to announce that the event agenda is now live. Click below to explore this year’s sessions.
 
 <div class="col col-3 col-lg text-center">
-<a class="button button--primary" href="cseug26-agenda/" target="_blank">Explore Agenda</a>
+<a class="button button--primary" href="/blog/cseug26-agenda/" target="_blank">Explore Agenda</a>
 </div>
 
 <br/>

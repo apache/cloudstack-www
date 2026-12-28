@@ -23,7 +23,7 @@ in our community:
 <div className="row">
 <div className="col col--4">
 
-![](bogdan.png "Bogdan Rohan" class="blog-image")
+![](bogdan.png "Bogdan Rohan")
 
 </div>
 <div className="col col--8">
@@ -56,7 +56,7 @@ trying to achieve:
 <div className="row">
 <div className="col col--4">
 
-![](george.png "George Lisandru" class="blog-image")
+![](george.png "George Lisandru")
 
 </div>
 <div className="col col--8">

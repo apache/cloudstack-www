@@ -27,7 +27,7 @@ multi-tenant IaaS cloud offering that aligns seamlessly with their mission.
 
 <!-- truncate -->
 
-# Tailoring Solutions in the Digital Age
+## Tailoring Solutions in the Digital Age
 
 The digital transformation has reshaped the way businesses operate and interact.
 It brings along new challenges that necessitate bespoke solutions. Stephan
@@ -45,7 +45,7 @@ custom solutions with open-source technology:
 >
 >-[Stephan Bienek](https://www.linkedin.com/in/stephan-bienek-66aa69206/), Head of Hosting, weSystems
 
-# A Quest for the Perfect Fit
+## A Quest for the Perfect Fit
 
 weSystems embarked on a journey to find the ideal platform for building a
 multi-tenant IaaS cloud offering that could handle diverse workloads and support
@@ -68,7 +68,7 @@ OpenStack, Proxmox, and VMware.
 <br/>
 <br/>
 
-# Empowering Complex Solutions
+## Empowering Complex Solutions
 
 The implementation journey began with a Proof of Concept (PoC) to evaluate
 CloudStack's capabilities. It quickly became evident that CloudStack offered the
@@ -84,7 +84,7 @@ operational efficiency and team trust. The ability to deploy standard and
 customized virtual machines, along with a clean and intuitive Web UI and API,
 facilitated easy adoption among the team and customers.
 
-# Contributing to the Open-Source Community
+## Contributing to the Open-Source Community
 
 As advocates of open-source software, weSystems finds value in contributing to
 CloudStack's ecosystem. They actively participate by proposing new

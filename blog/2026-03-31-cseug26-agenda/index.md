@@ -20,11 +20,11 @@ insights, technical deep dives, and migration strategies.
 
 <!-- truncate -->
 
-# Event Agenda
+## Event Agenda
 
 *__09:30 – 10:00__*
 
-__Registration and Morning Coffee __
+__Registration and Morning Coffee__
 
 Start the day by networking with fellow Apache CloudStack users,
 partners, and community members.
@@ -37,13 +37,13 @@ Welcome remarks and introduction to the day’s sessions.
 
 *__10:15 – 10:30__*
 
-__ CBS Digital Sovereignty Strategy [Erik Logtenberg](https://www.linkedin.com/in/eriklogtenberg/?originalSubdomain=nl) — CIO, [CBS](https://www.cbs.nl/en-gb)__
+__CBS Digital Sovereignty Strategy [Erik Logtenberg](https://www.linkedin.com/in/eriklogtenberg/?originalSubdomain=nl) — CIO, [CBS](https://www.cbs.nl/en-gb)__
 
 An overview of CBS’s approach to digital sovereignty and cloud independence.
 
 *__10:30 – 11:00__*
 
-__ What's New in Apache CloudStack – Release and Features Overview [Boris Stoyanov]( https://www.linkedin.com/in/bstoyanov/) — Director of Engineering, [ShapeBlue](https://www.shapeblue.com/)__
+__What's New in Apache CloudStack – Release and Features Overview [Boris Stoyanov]( https://www.linkedin.com/in/bstoyanov/) — Director of Engineering, [ShapeBlue](https://www.shapeblue.com/)__
 
 Let’s take a look at the 4.23 release and what’s new. Attendees will
 walk through the latest features and enhancements, highlighting how

@@ -18,7 +18,7 @@ extraordinary gathering of cloud enthusiasts, developers, and industry leaders.
 
 <!-- truncate -->
 
-# A Glimpse into the Agenda
+## A Glimpse into the Agenda
 
 The [recently released agenda](https://www.cloudstackcollab.org/#schedule)
 offers a tantalizing glimpse into what attendees can expect over the two days of
@@ -31,7 +31,7 @@ from the agenda:
 <div className="row">
 <div className="col col--3">
 
-![](rohit.png "Rohit Yadav" class="blog-image")
+![](rohit.png "Rohit Yadav")
 
 </div>
 <div className="col col--9">
