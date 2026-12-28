@@ -22,16 +22,19 @@ CloudMonkey v5.2.0, the latest feature release of its command line interface too
 <li>During installation and upgrades, it will detect the platform to install either pyreadline (Windows) or readline (OSX and Linux);</li>
 </ul>
 
-<p><h3  id="downloadsanddocumentation">Downloads and Documentation</h3></p>
+### Downloads and Documentation {#downloadsanddocumentation}
+
 <p>The official source code for CloudMonkey v5.2.0 can be downloaded from <a href="http://cloudstack.apache.org/downloads.html">http://cloudstack.apache.org/downloads.html</a>. A community-maintained distribution is available at the Python Package Index (PyPi) at <a href="http://pypi.python.org/pypi/CloudMonkey/">http://pypi.python.org/pypi/CloudMonkey/</a></p>
 
 <p>CloudMonkey's usage is documented at <a href="https://cwiki.apache.org/confluence/display/CLOUDSTACK/CloudStack+CloudMonkey+CLI">https://cwiki.apache.org/confluence/display/CLOUDSTACK/CloudStack+CloudMonkey+CLI</a>
 Package documentation can be found at <a href="http://pythonhosted.org/cloudmonkey/">http://pythonhosted.org/cloudmonkey/</a></p>
 
-<p><h3 id="availabilityandoversight">Availability and Oversight</h3></p>
+### Availability and Oversight {#availabilityandoversight}
+
 <p>As with all Apache products, CloudMonkey is released under the Apache License v2.0, and is overseen by a self-selected team of active contributors to the project.  The Apache CloudStack Project Management Committee (PMC) guides the Project's day-to-day operations, including community development and product releases.</p>
 
-<p><h3  id="aboutapachecloudstack">About Apache CloudStack</h3></p>
+### About Apache CloudStack {#aboutapachecloudstack}
+
 <p>Apache CloudStack is a mature, turnkey integrated Infrastructure-as-a-Service (IaaS) Open Source software platform that allows users to build feature-rich public and private cloud environments. Hailed by Gartner Group as "a solid product", CloudStack includes an intuitive user interface and rich APIs for managing the compute, networking, software, and storage infrastructure resources. CloudStack entered the Apache Incubator in April 2012 and became an Apache Top-level Project in March 2013. For downloads, documentation, and ways to become involved with Apache CloudStack, visit <a href="http://cloudstack.apache.org/">http://cloudstack.apache.org/</a> and <a href="https://twitter.com/CloudStack">https://twitter.com/CloudStack</a></p>
 
-# # #
+\# # #

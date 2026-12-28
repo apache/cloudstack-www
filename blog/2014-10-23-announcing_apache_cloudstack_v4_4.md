@@ -28,18 +28,22 @@ slug: announcing_apache_cloudstack_v4_4
 
 <p>CloudStack originated at Cloud.com, which was acquired by Citrix in 2011. CloudStack was submitted to the Apache Incubator in April 2012 and graduated as an Apache Software Foundation Top-level Project in March 2013.</p>
 
-<p><h3 id="availability">Availability</h3></p>
+### Availability {#availability}
+
 <p>CloudStack v4.4.1 is available immediately as a free download from http://cloudstack.apache.org/downloads.html. Apache CloudStack software is released under the Apache License v2.0.</p>
 
-<p><h3 id="governanceandoversight">Governance and Oversight</h3></p>
+### Governance and Oversight {#governanceandoversight}
+
 <p>Apache CloudStack is overseen by a self-selected team of active contributors to the project. A Project Management Committee (PMC) guides the Project's day-to-day operations, including community development and product releases.</p>
 
-<p><h3 id="getinvolved">Get Involved!</h3></p>
+### Get Involved! {#getinvolved}
+
 <p>Apache CloudStack welcomes contribution and community participation through mailing lists as well as attending face-to-face MeetUps, developer trainings, and user events. Catch CloudStack in action at the CloudStack Collaboration Conference, the official user/developer conference of the Apache CloudStack community, 19-21 November 2014 in Budapest, Hungary @CCCEU14 and <a href="http://cloudstackcollab.org">http://cloudstackcollab.org</a></p>
 
-<p><h3 id="aboutapachecloudstack">About Apache CloudStack</h3></p>
+### About Apache CloudStack {#aboutapachecloudstack}
+
 <p>Apache CloudStack is a mature, turnkey integrated Infrastructure-as-a-Service (IaaS) Open Source software platform that allows users to build feature-rich public and private cloud environments. Hailed by Gartner Group as "a solid product", CloudStack includes an intuitive user interface and rich APIs for managing the compute, networking, software, and storage infrastructure resources. CloudStack entered the Apache Incubator in April 2012 and became an Apache Top-level Project in March 2013. For downloads, documentation, and ways to become involved with Apache CloudStack, visit <a href="http://cloudstack.apache.org/">http://cloudstack.apache.org/</a> and <a href="https://twitter.com/CloudStack">https://twitter.com/CloudStack</a></p>
 
-# # #
+\# # #
 
 <p>© The Apache Software Foundation. "Apache", "CloudStack", "Apache CloudStack", the Apache CloudStack logo, and the Apache CloudStack Cloud Monkey logo are registered trademarks or trademarks of The Apache Software Foundation. All other brands and trademarks are the property of their respective owners.</p>

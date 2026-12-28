@@ -4,15 +4,13 @@ title: "[CVE-2014-0031] CloudStack ListNetworkACL API discloses ACLs for other u
 tags: [announcement]
 slug: cve_2014_0031_cloudstack_listnetworkacl
 ---
-<p>
-Product: Apache CloudStack<br/>
+<p>Product: Apache CloudStack<br/>
 Vendor: Apache Software Foundation<br/>
 Vulnerability type: Information Disclosure<br/>
 Vulnerable Versions: Apache CloudStack 4.2.0<br/>
 CVE References: CVE-2014-0031<br/>
 Risk Level: Low<br/>
-CVSSv2 Base Scores: 3.5  (AV:N/AC:M/Au:S/C:P/I:N/A:N)<br/>
-</p>
+CVSSv2 Base Scores: 3.5  (AV:N/AC:M/Au:S/C:P/I:N/A:N)</p>
 
 <p>Description:</p>
 <p>The Apache CloudStack Security Team was notified of a an
