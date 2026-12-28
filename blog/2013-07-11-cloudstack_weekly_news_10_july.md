@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: CloudStack Weekly News - 10 July 2013
 

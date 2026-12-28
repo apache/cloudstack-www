@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: CloudStack Advisory on Insecure Project Invitation Token (CVE-2022-26779)
 tags: [announcement]

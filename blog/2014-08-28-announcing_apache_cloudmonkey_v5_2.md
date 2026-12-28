@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Announcing Apache™ CloudMonkey™ v5.2.0
 tags: [announcement]

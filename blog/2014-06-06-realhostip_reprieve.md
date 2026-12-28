@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Realhostip Reprieve for CloudStack Users
 

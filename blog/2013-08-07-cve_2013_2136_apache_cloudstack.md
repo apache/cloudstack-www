@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: "[CVE-2013-2136] Apache CloudStack Cross-site scripting (XSS) vulnerabiliity"
 tags: [announcement]

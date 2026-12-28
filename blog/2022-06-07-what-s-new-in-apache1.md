@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: What's New in Apache CloudStack 4.17
 tags: [announcement]

@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: 'Meet the Community - K B Shiv Kumar '
 tags: [community]

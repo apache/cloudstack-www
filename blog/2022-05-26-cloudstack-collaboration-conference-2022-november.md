@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: CloudStack Collaboration Conference 2022 - November 14-16
 tags: [announcement]

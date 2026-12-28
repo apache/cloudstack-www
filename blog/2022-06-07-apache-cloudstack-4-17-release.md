@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Apache CloudStack 4.17.0.0 LTS Release
 tags: [announcement]

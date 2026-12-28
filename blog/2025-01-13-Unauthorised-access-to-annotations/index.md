@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: 'CVE-2025-22828: Unauthorised access to annotations'
 tags: [announcement]

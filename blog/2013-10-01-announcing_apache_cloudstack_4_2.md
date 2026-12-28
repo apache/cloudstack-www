@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Announcing Apache CloudStack 4.2.0
 tags: [announcement]

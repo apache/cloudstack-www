@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: The Apache CloudStack Project Announces Apache™ CloudMonkey™ v5.3.0
 tags: [announcement]

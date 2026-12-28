@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Meet the Community - Simon Weller - VP of Apache CloudStack
 tags: [community]

@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: CloudStack Collaboration Conference Schedule
 tags: [news]

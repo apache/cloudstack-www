@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: CloudStack Collaboration Conference 2022 Roundup
 tags: [news]
