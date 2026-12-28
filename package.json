@@ -24,8 +24,8 @@
     "clsx": "^2.0.0",
     "docusaurus-plugin-sass": "^0.2.6",
     "prism-react-renderer": "^2.3.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
     "react-share": "^5.1.0",
     "react-stickynode": "^4.1.1",
     "react-twitter-embed": "^4.0.4",
@@ -35,7 +35,7 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/types": "3.10.2",
     "@tsconfig/docusaurus": "^1.0.5",
-    "@types/react": "^18.3.0",
+    "@types/react": "^19.0.0",
     "typescript": "~5.6.2"
   },
   "browserslist": {
