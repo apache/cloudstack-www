@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkwebsite=globalThis.webpackChunkwebsite||[]).push([[24198],{48376(a){a.exports=JSON.parse('{"label":"roundup","permalink":"/blog/tags/roundup","allTagsPath":"/blog/tags","count":14}')}}]);
