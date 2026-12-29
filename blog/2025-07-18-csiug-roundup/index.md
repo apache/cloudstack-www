@@ -35,7 +35,7 @@ graphic.**
 The day began with a warm welcome and a reflection on how far the
 CloudStack community in India has come — and where it’s headed next.
 
-[![](RohitWelcome.png "Meetup Kickoff and Welcome - slides")](https://www.slideshare.net/slideshow/meetup-kickoff-welcome-rohit-yadav-csiug-chairman/281668761)
+[![](RohitWelcome.png "Meetup Kickoff & Welcome - slides")](https://www.slideshare.net/slideshow/meetup-kickoff-welcome-rohit-yadav-csiug-chairman/281668761)
 
 ##### The Yotta x CloudStack Advantage: a Scalable, India-First Cloud - Tailored for Sovereignty, Flexibility, Affordability and Innovation – [Sunil Gupta](https://www.linkedin.com/in/sunilgupta1701/), CEO at [Yotta](https://yotta.com)
 

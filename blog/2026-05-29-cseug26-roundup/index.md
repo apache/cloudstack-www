@@ -94,7 +94,7 @@ Marc De Schepper demonstrated how Commvault enhances Apache CloudStack with ente
 
 The session provided insight into Commvault’s broader portfolio while showcasing strategies for building cyber resilience through practical implementation blueprints and live demonstrations.
 
-[![](Commvault.png "Safeguarding Apache CloudStack – Data Protection and Recovery Powered by Commvault – slides")](https://www.slideshare.net/slideshow/safeguarding-apache-cloudstack-data-protection-recovery-powered-by-commvault-marc-de-schepper/287821425)
+[![](Commvault.png "Safeguarding Apache CloudStack – Data Protection & Recovery Powered by Commvault – slides")](https://www.slideshare.net/slideshow/safeguarding-apache-cloudstack-data-protection-recovery-powered-by-commvault-marc-de-schepper/287821425)
 
 ##### CloudStack Multisite Networking – [Noa Omer](https://www.linkedin.com/in/noa-omer/), [Cyso Group](https://www.linkedin.com/company/cyso-group/)
 
