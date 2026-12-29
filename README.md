@@ -77,11 +77,11 @@ git push
 - go to sleep
 
 
-## Updating the who.md file
+## Updating the who.mdx file
 
-Every time new committers or PMC members are invited to CloudStack, the parent list maintained at: https://people.apache.org/committers-by-project.html#cloudstack is updated. This can be used to automate the generation of who.md file which is used at https://cloudstack.staged.apache.org/who/
+Every time new committers or PMC members are invited to CloudStack, the parent list maintained at: https://people.apache.org/committers-by-project.html#cloudstack is updated. This can be used to automate the generation of who.mdx file which is used at https://cloudstack.staged.apache.org/who/
 
-To generate the who.md file, follow the given steps:
+To generate the who.mdx file, follow the given steps:
 
 1. Install the necessary dependencies:
 
@@ -95,4 +95,4 @@ pip install -r requirements.txt
 python3 source/generate_who.py
 ```
 
-NOTE: Currently, the PMC Chair's name needs to be manually updated in the script.
+NOTE: The PMC Chair's name, picture and quote need to be updated manually in `src/components/VP/index.tsx`.
