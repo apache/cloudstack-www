@@ -10,7 +10,7 @@ slug: apache_cloudstack_4_1_0
 
 <p>The 4.1.0 release represents more than five months of development effort by the Apache CloudStack community. The release includes many new features and bugfixes from the 4.0.x cycle. The 4.1.0 release also marks major changes in the codebase to make CloudStack easier for developers, a new structure for creating RPM/Debian packages, and completes the changeover to using Maven as a build tool.</p>
 
-<h2 id="newfeatures">New Features</h2>
+## New Features {#newfeatures}
 
 <p>Some of the notable new features in Apache CloudStack 4.1.0 include:</p>
 
@@ -27,7 +27,7 @@ slug: apache_cloudstack_4_1_0
 <li>Autoscaling support in conjunction with load balancing devices such as NetScaler.</li>
 </ul>
 
-<h2 id="downloads">Downloads</h2>
+## Downloads {#downloads}
 
 <p>The official source is available from:</p>
 
@@ -37,11 +37,11 @@ slug: apache_cloudstack_4_1_0
 
 <p>Note that there is a known issue with 4.1.0 and a recent Tomcat release. This has been addressed in the convenience binaries, but is still present in 4.1.0 source release. We will be working on a 4.1.1 release that will contain that fix shortly.</p>
 
-<h2 id="cloudstackcollaborationconference">CloudStack Collaboration Conference</h2>
+## CloudStack Collaboration Conference {#cloudstackcollaborationconference}
 
 <p>The CloudStack community will be gathering for its second conference this month in Santa Clara, CA. The event will start on June 23rd with a hackathon, then formal programming on June 24th and 25th. This year we&#8217;ve gotten some fantastic keynotes, including DevOps legend Gene Kim (author of &#8220;The Phoenix Project&#8221;). You can find all the details at http://www.cloudstackcollab.org/, and the schedule at http://www.cloudstackcollab.org/schedule/. </p>
 
-<h2 id="aboutapachecloudstack">About Apache CloudStack</h2>
+## About Apache CloudStack {#aboutapachecloudstack}
 
 <p>Apache CloudStack is a complete software suite for creating Infrastructure-as-a-Service (IaaS) clouds. Target environments include service providers and enterprises. It is used by many service providers to set up an on-demand, elastic cloud computing services and by enterprises to set up a private cloud for use by their own employees. Apache CloudStack is also available to individuals and organizations that wish to study and implement an IaaS for personal, educational, and/or production use.</p>
 

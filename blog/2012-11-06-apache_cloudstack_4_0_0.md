@@ -12,7 +12,7 @@ slug: apache_cloudstack_4_0_0
 
 <p>The 4.0.0-incubating release represents the culmination of more than six months work by the CloudStack community. The release includes more than a dozen new features, many bugfixes, security fixes, and a fully audited codebase that complies with ASF guidelines. </p>
 
-<h2 id="newfeatures:">New Features:</h2>
+## New Features: {#newfeatures:}
 
 <ul>
 <li>Inter-VLAN Routing (VPC)</li>
@@ -31,7 +31,7 @@ slug: apache_cloudstack_4_0_0
 <li>KVM Hypervisor support upgraded to work with Ubuntu 12.04 and RHEL 6.3</li>
 </ul>
 
-<h2 id="downloads">Downloads</h2>
+## Downloads {#downloads}
 
 <p>The official source code release can be downloaded from:</p>
 
@@ -39,7 +39,7 @@ slug: apache_cloudstack_4_0_0
 
 <p>In addition to the official source code release, individual contributors have also made convenience binaries available on the Apache CloudStack download page.</p>
 
-<h2 id="cloudstackcollaborationconference">CloudStack Collaboration Conference</h2>
+## CloudStack Collaboration Conference {#cloudstackcollaborationconference}
 
 <p>The CloudStack project will have its first collaboration conference in Las Vegas, from November 30th through December 2nd at The Venetian. The conference will provide an opportunity for the community to learn more about CloudStack, share best practices for deploying CloudStack, and discuss ideas for upcoming releases. </p>
 
@@ -47,6 +47,6 @@ slug: apache_cloudstack_4_0_0
 
 <p><a href="http://collab12.cloudstack.org/">http://collab12.cloudstack.org/</a></p>
 
-<h2 id="incubating">Incubating</h2>
+## Incubating {#incubating}
 
 <p>Apache CloudStack is an effort undergoing incubation at The Apache Software Foundation (ASF). Incubation is required of all newly accepted projects until a further review indicates that the infrastructure, communications, and decision making process have stabilized in a manner consistent with other successful ASF projects. While incubation status is not necessarily a reflection of the completeness or stability of the code, it does indicate that the project has yet to be fully endorsed by the ASF.</p>

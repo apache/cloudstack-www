@@ -10,7 +10,7 @@ slug: announcing_cloudstack_collaboration_conference_2013
 
 <p>We will, of course, be having some quality fun time help the community get to know one another and offset all the hard work we&#8217;ve been doing to move the Apache CloudStack project to a top-level project and get the 4.1.0 release close to shipping. </p>
 
-<h2 id="importantdates">Important Dates</h2>
+## Important Dates {#importantdates}
 
 <p>The Call for Papers begins on April 22nd! You can submit your <a href="http://cloudstackcollab.net/CfP/">proposal at CloudStackCollab.net</a>. </p>
 
@@ -29,7 +29,7 @@ slug: announcing_cloudstack_collaboration_conference_2013
 <li>The Conference ends on <strong>June 25th</strong>.</li>
 </ul>
 
-<h2 id="locationandpricing">Location and Pricing</h2>
+## Location and Pricing {#locationandpricing}
 
 <p>The CloudStack Collaboration Conference 2013 will be at the Santa Clara Convention Center, less than 5 minutes away from the San Jose International Airport (SJC). </p>
 

@@ -22,7 +22,7 @@ minor security vulnerabilities (CVE&#8211;2013&#8211;2756 and CVE&#8211;2013&#82
 problems displaying storage statistics, a fix for the SSVM HTTP proxy,
 support for CentOS 6.4, and other fixes.</p>
 
-<h2 id="downloads">Downloads</h2>
+## Downloads {#downloads}
 
 <p>The official source code releases can be downloaded from:</p>
 
@@ -32,7 +32,7 @@ support for CentOS 6.4, and other fixes.</p>
 have also made convenience binaries available on the Apache CloudStack
 download page.</p>
 
-<h2 id="aboutapachecloudstack">About Apache CloudStack</h2>
+## About Apache CloudStack {#aboutapachecloudstack}
 
 <p>Apache CloudStack is a complete software suite for creating
 Infrastructure-as-a-Service (IaaS) clouds. Target environments include
