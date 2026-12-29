@@ -3,6 +3,8 @@ layout: post
 title: Apache CloudStack Weekly News - 10 June 2013
 
 slug: apache_cloudstack_weekly_news_10
+mdx:
+  format: md
 ---
 <p><a href="/img/imported/ab378739-3c34-48ea-9495-2c49e23e58d6"><img src="/img/imported/ab378739-3c34-48ea-9495-2c49e23e58d6?t=true" alt="square-cloudmonkey.png" align="left" vspace="5" hspace="5"></img></a>This week, we take a look at the 4.2.0 feature freeze pushback, the Apache CloudStack user survey, and new committers and PMC members for Apache CloudStack.</p>
 

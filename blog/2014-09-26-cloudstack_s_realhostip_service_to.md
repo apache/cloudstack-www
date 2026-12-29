@@ -3,6 +3,8 @@ layout: post
 title: CloudStack's realhostip service to retire in less than a week!
 
 slug: cloudstack_s_realhostip_service_to
+mdx:
+  format: md
 ---
 <p>As <a href="https://blogs.apache.org/cloudstack/entry/realhostip_service_is_being_retired">previously</a> <a href="https://blogs.apache.org/cloudstack/entry/realhostip_reprieve">mentioned</a>, the realhostip.com dynamic DNS service is being retired at the end of September.</p>
 

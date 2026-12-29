@@ -13,7 +13,7 @@ slug: cloudstack-european-user-group-may
 
 <p><strong>Take a minute to register now and save your place. Come join us and meet developers, users and committers.</strong></p>
 
-<a class="button button--primary" href="https://www.eventbrite.com/e/cloudstack-european-user-group-2023-tickets-513821653397"><b>REGISTER NOW</b></a>
+<a class="button button--primary" href="https://www.eventbrite.com/e/cloudstack-european-user-group-2023-tickets-513821653397" target="_blank" rel="noopener noreferrer"><b>REGISTER NOW</b></a>
 <br/>
 <br/>
 <strong>Why Join the CSEUG</strong>

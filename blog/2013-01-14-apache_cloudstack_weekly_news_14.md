@@ -3,6 +3,8 @@ layout: post
 title: Apache CloudStack Weekly News - 14 January 2013
 
 slug: apache_cloudstack_weekly_news_14
+mdx:
+  format: md
 ---
 Each week, we'll summarize the most important issues and developments in the Apache CloudStack (incubating) community. This week, the vote on accepting Marvin tests, Apache CloudStack bylaws, issues with features for 4.1.0, and upcoming events.
 

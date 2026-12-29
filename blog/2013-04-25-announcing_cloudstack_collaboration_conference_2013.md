@@ -3,6 +3,8 @@ layout: post
 title: Announcing CloudStack Collaboration Conference 2013
 
 slug: announcing_cloudstack_collaboration_conference_2013
+mdx:
+  format: md
 ---
 <p><a href="/img/imported/ab378739-3c34-48ea-9495-2c49e23e58d6"><img src="/img/imported/ab378739-3c34-48ea-9495-2c49e23e58d6?t=true" alt="square-cloudmonkey.png" align="left" vspace="6" hspace="6"></img></a>After a successful first run in Las Vegas, we&#8217;re bringing back the <a href="http://cloudstackcollab.net/">CloudStack Collaboration Conference</a> for 2013! This time we&#8217;re gathering the community in Santa Clara, California from Sunday June 23rd through Tuesday June 25th.</p>
 

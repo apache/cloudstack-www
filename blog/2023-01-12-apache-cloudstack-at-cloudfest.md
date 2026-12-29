@@ -28,4 +28,4 @@ CloudFest is the largest and most important cloud event of the year. Gathering m
 <h2><strong>Get a free pass for CloudFest 2023 with </strong><strong>Apache CloudStack</strong></h2>
 <p>As an exhibitor at CloudFest 2023, we have the chance to give away free passes to all the technology users and community members. Claim your free ticket with code &nbsp;<strong>fSy8UQnW</strong>.</p>
 
-<a href="https://registration.cloudfest.com/registration?code=fSy8UQnW2"><b>CLAIM A FREE TICKET FOR CLOUDFEST</b></a>
+<a href="https://registration.cloudfest.com/registration?code=fSy8UQnW2" target="_blank" rel="noopener noreferrer"><b>CLAIM A FREE TICKET FOR CLOUDFEST</b></a>

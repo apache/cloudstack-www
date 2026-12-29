@@ -8,7 +8,7 @@ slug: meet-the-community-pearl-dsilva
 
 The Apache CloudStack Community is an ever-growing and rapidly-developed community of people all around the globe committed to open-source technology. We are a welcoming society for new contributors and people keen on technology. This blog series will present you with recent CloudStack Committers and PMC members. Learn more about our tech society!
 
-Meet <a href="https://github.com/Pearl1594">Pearl Dsilva</a> – one of the CloudStack Committers. Learn more about her!
+Meet <a href="https://github.com/Pearl1594" target="_blank" rel="noopener noreferrer">Pearl Dsilva</a> – one of the CloudStack Committers. Learn more about her!
 
 <!-- truncate -->
 
