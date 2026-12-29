@@ -16,4 +16,4 @@ Note: This workaround removes the StorPool plugin support. StorPool users should
 
 This issue will be fixed in the upcoming CloudStack version 4.17.1.0.<br />
 
-[1]&nbsp;<a href="https://github.com/apache/cloudstack/issues/6455" title="https://github.com/apache/cloudstack/issues/6455">https://github.com/apache/cloudstack/issues/6455</a></p>
+[1]&nbsp;[https://github.com/apache/cloudstack/issues/6455](https://github.com/apache/cloudstack/issues/6455)</p>

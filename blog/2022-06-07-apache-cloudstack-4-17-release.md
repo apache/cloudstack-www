@@ -26,26 +26,26 @@ Apache CloudStack 4.17.0.0 is a 4.17 LTS release with 383 new features, improvem
 <h2>Documentation</h2>
 
 The full list of new features can be found in the project release<br />
-notes at&nbsp;<a href="http://docs.cloudstack.apache.org/en/4.17.0.0/releasenotes/changes.html" rel="noopener noreferrer" target="_blank">http://docs.cloudstack.apache.org/en/4.17.0.0/releasenotes/changes.html</a><br />
+notes at&nbsp;[http://docs.cloudstack.apache.org/en/4.17.0.0/releasenotes/changes.html](http://docs.cloudstack.apache.org/en/4.17.0.0/releasenotes/changes.html)<br />
 
 The CloudStack documentation includes upgrade instructions from<br />
 previous versions of Apache CloudStack, and can be found at:<br />
-<a href="http://docs.cloudstack.apache.org/en/4.17.0.0/upgrading/index.html" rel="noopener noreferrer" target="_blank">http://docs.cloudstack.apache.org/en/4.17.0.0/upgrading/index.html</a><br />
+[http://docs.cloudstack.apache.org/en/4.17.0.0/upgrading/index.html](http://docs.cloudstack.apache.org/en/4.17.0.0/upgrading/index.html)<br />
 
 The official installation, administration and API documentation for<br />
 each of the releases are available on our documentation page:<br />
-<a href="http://docs.cloudstack.apache.org/" rel="noopener noreferrer" target="_blank">http://docs.cloudstack.apache.org/</a><br />
-<br />
-<strong># Downloads</strong><br />
+[http://docs.cloudstack.apache.org/](http://docs.cloudstack.apache.org/)<br />
+
+**# Downloads**<br />
 The official source code for the 4.17.0.0 release can be downloaded<br />
-from our downloads page:&nbsp;<a href="http://cloudstack.apache.org/downloads.html" rel="noopener noreferrer" target="_blank">http://cloudstack.apache.org/downloads.html</a><br />
+from our downloads page:&nbsp;[http://cloudstack.apache.org/downloads.html](http://cloudstack.apache.org/downloads.html)<br />
 
 In addition to the official source code release, individual<br />
 contributors have also made convenience binaries available on the<br />
 Apache CloudStack download page, and can be found at:<br />
 
-<a href="https://download.cloudstack.org/ubuntu/dists/" rel="noopener noreferrer" target="_blank">https://download.cloudstack.org/ubuntu/dists/</a><br />
-<a href="https://download.cloudstack.org/centos/7/" rel="noopener noreferrer" target="_blank">https://download.cloudstack.org/centos/7/</a><br />
-<a href="https://download.cloudstack.org/centos/8/" rel="noopener noreferrer" target="_blank">https://download.cloudstack.org/centos/8/</a><br />
-<a href="https://download.cloudstack.org/suse/15" rel="noopener noreferrer" target="_blank">https://download.cloudstack.org/suse/15</a><br />
-<a href="https://www.shapeblue.com/packages/" rel="noopener noreferrer" target="_blank">https://www.shapeblue.com/packages/</a>
+[https://download.cloudstack.org/ubuntu/dists/](https://download.cloudstack.org/ubuntu/dists/)<br />
+[https://download.cloudstack.org/centos/7/](https://download.cloudstack.org/centos/7/)<br />
+[https://download.cloudstack.org/centos/8/](https://download.cloudstack.org/centos/8/)<br />
+[https://download.cloudstack.org/suse/15](https://download.cloudstack.org/suse/15)<br />
+[https://www.shapeblue.com/packages/](https://www.shapeblue.com/packages/)

@@ -23,7 +23,7 @@ Highlights include:
 
 CloudStack LTS branches are supported for 18 months and will receive updates for the first 12 months and only security updates in the last 6 months. Apache CloudStack is an integrated Infrastructure-as-a-Service (IaaS) software platform that allows users to build feature-rich public and private cloud environments. CloudStack includes an intuitive user interface and rich API for managing the compute, networking, software, and storage resources.
 
-The project became an Apache top-level project in March 2013. More information about Apache CloudStack can be found at: <a tabindex="-1" href="https://cloudstack.apache.org/" target="_blank" rel="noopener noreferrer" data-stringify-link="https://cloudstack.apache.org/" data-sk="tooltip_parent" data-remove-tab-index="true">https://cloudstack.apache.org/</a>
+The project became an Apache top-level project in March 2013. More information about Apache CloudStack can be found at: [https://cloudstack.apache.org/](https://cloudstack.apache.org/)
 
 ## Documentation
 
