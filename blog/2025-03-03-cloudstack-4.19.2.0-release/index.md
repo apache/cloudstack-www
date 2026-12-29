@@ -11,7 +11,7 @@ slug: cloudstack-4.19.2.0-release
 The Apache CloudStack project is pleased to announce the release of CloudStack
 4.19.2.0.
 
-<!-- truncate -->
+{/* truncate */}
 
 The CloudStack 4.19.2.0 release is a maintenance update within the 4.19.x LTS branch. This release includes over 170 fixes, bringing the total number of fixes since version 4.19.0 to approximately 480.
 

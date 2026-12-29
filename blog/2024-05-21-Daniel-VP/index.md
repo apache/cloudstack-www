@@ -19,7 +19,7 @@ ensuring the health and growth of both the project and its community,
 guiding its further development while fostering a collaborative
 environment.
 
-<!-- truncate -->
+{/* truncate */}
 
 In our exclusive interview with Daniel, we explore the
 responsibilities and vision he brings to this role. As he explains,

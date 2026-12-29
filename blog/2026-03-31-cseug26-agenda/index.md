@@ -18,7 +18,7 @@ The event brings together industry experts, Apache CloudStack
 contributors, and infrastructure specialists to share practical
 insights, technical deep dives, and migration strategies.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Event Agenda
 

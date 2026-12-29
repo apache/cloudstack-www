@@ -10,7 +10,7 @@ slug: terraform-provider-0.6.0-release
 
 We are pleased to announce the release of Apache CloudStack Terraform provider v0.6.0.
 
-<!-- truncate -->
+{/* truncate */}
 
 Terraform is an open-source infrastructure-as-code software tool that
 provides a consistent CLI workflow for managing resources across

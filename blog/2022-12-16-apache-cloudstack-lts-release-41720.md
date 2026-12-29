@@ -13,7 +13,7 @@ The Apache CloudStack project is pleased to announce the release of CloudStack 4
 
 The CloudStack 4.17.2.0 release is a maintenance release as part of its 4.17.x  LTS branch and contains more than 20 fixes since the CloudStack 4.17.1.0 release.
 
-<!-- truncate -->
+{/* truncate */}
 
 CloudStack LTS branches are supported for 18 months and will receive updates for the first 12 months and only security updates in the last 6 months.
 

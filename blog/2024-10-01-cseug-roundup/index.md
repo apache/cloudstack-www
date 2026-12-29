@@ -13,7 +13,7 @@ This year’s CloudStack European User Group was another successful
 event for the community. The event drew a strong audience,
 highlighting the growth of the CloudStack community in the region.
 
-<!-- truncate -->
+{/* truncate */}
 
 Discussions centred around CloudStack’s capabilities as a compelling
 alternative to VMware, highlighting the many benefits organisations

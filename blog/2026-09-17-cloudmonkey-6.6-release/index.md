@@ -12,7 +12,7 @@ We are pleased to announce the release of Apache CloudStack CloudMonkey v6.6.0,
 the latest version of the popular command-line interface tool for managing
 Apache CloudStack environments.
 
-<!-- truncate -->
+{/* truncate */}
 
 CloudMonkey 6.6.0 focuses on stronger security, smoother day-to-day use of the
 shell, and more reliable autocompletion. API requests can now be signed with

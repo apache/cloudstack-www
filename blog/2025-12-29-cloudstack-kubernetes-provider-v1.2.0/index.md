@@ -26,7 +26,7 @@ highlighted features include:
 * Support configuring source CIDR list
 * ARM support for docker images
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Documentation
 

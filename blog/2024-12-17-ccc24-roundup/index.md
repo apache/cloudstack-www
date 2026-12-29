@@ -10,7 +10,7 @@ slug: ccc-2024-roundup
 
 The [CloudStack Collaboration Conference](https://www.cloudstackcollab.org/) 2024 was held in Madrid, Spain, from November 20-22, bringing together CloudStack users, developers, and operators from over 40 countries.
 
-<!-- truncate -->
+{/* truncate */}
 
 This annual in-person event provided a valuable platform for the global CloudStack community to connect, collaborate, and contribute to shaping the future of the open-source platform. Taking place at [Orense 34](https://www.meetingplace.es/en/orense-34/), the conference offered a variety of in-depth sessions, workshops, and discussions covering topics such as CloudStack architecture, scalability, automation, security, and best practices. It was a unique opportunity for attendees to learn from industry experts, exchange real-world insights, and discover the latest innovations in CloudStack.
 

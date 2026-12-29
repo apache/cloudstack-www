@@ -21,7 +21,7 @@ such as GPU support and VMware-to-KVM migration, and shares his thoughts on
 future opportunities around observability, infrastructure integrations, and
 AI-focused workloads.
 
-<!-- truncate -->
+{/* truncate */}
 
 ##### Introduce yourself in a few words and what your current job role is?
 

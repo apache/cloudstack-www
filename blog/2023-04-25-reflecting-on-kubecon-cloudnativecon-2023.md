@@ -19,7 +19,7 @@ pitfalls, hacks, learnings, and key takeaways from
 [our journey to develop CAPC](https://www.youtube.com/watch?v=AR8JXotMir8&t=44s) –
 the CAPI Provider for Apache CloudStack.
 
-<!-- truncate -->
+{/* truncate */}
 
 <h3>The CloudStack Booth</h3>
 

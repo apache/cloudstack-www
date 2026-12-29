@@ -16,7 +16,7 @@ walked around a tech event in polo shirts carrying the Apache
 CloudStack logo. Not as a statement. Not as a marketing move. Simply
 because it is part of who they are and what they do every day.
 
-<!-- truncate -->
+{/* truncate */}
 
 But why does a managed services provider and cloud operator wear open
 source on its sleeve, literally and professionally? The answer starts

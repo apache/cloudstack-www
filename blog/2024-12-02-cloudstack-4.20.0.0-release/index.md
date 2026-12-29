@@ -19,7 +19,7 @@ management platform. It comes as a product of extensive contributions
 from the development community and is a LTS release, guaranteeing
 ongoing maintenance and support for a period of 18 months
 
-<!-- truncate -->
+{/* truncate */}
 
 The 4.20 release contains 26 new features, 79 improvements and 59 bug
 fixes since 4.19.
@@ -96,7 +96,7 @@ https://www.shapeblue.com/packages/
 
 </div>
 <div className="col col--9">
-<em>
+<div className="fst-italic">
 "The 4.20 release brings a balanced set of new features, fixes, and upgrades for Apache CloudStack. Including:
  <ul>
   <li>Dynamic and static routing for networks;</li>
@@ -111,7 +111,7 @@ Furthermore, already existing features were revamped, such as the Quota plugin, 
   <li>upgrades in the system VM template.</li>
 </ul>
 "
-</em>
+</div>
 
 \- [João Jandre Paraquetti](https://www.linkedin.com/in/joão-jandre-136a32159), CloudStack Committer, 4.20 Release Manager
 </div>

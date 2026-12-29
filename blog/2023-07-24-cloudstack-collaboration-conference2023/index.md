@@ -22,7 +22,7 @@ with free entry to anybody adopting or interested in the open-source technology.
 <br/>
 <br/>
 
-<!-- truncate -->
+{/* truncate */}
 
 ## What to Expect
 

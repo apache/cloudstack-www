@@ -15,7 +15,7 @@ The Apache CloudStack project is pleased to announce the release of CloudStack 4
 
 The CloudStack 4.22.2.0 release is a maintenance release as part of its 4.22.x LTS branch and contains around 170 fixes and improvements since the CloudStack 4.22.1.0 release. Some of the highlights include:
 
-<!-- truncate -->
+{/* truncate */}
 
 · **SystemVM template updated to Debian 12.15** – The template used for virtual routers, console proxy and secondary storage VMs is now built on Debian 12.15, so system VMs get the latest Debian fixes and security updates.
 
@@ -88,11 +88,11 @@ https://www.shapeblue.com/cloudstack-packages/
 
 </div>
 <div className="col col--9">
-<em>
+<div className="fst-italic">
 “Apache CloudStack 4.22.2.0 is the result of a community-wide effort. As release manager, I’d like to thank everyone who reported issues, contributed fixes and improvements, reviewed changes, and tested the release candidates. Your work helped to bring new features, 170+ fixes and improvements to the 4.22 LTS branch.
 
 The new Ubuntu 26.04 LTS support expands deployment options, while incremental NAS backups for KVM reduce the amount of data backed up after the initial full backup. The support for OpenTelemetry tracing and additional VM orchestration metrics make it easier to diagnose issues in your CloudStack environment. The release also gives CloudStack users more flexibility when importing VMs and improves the performance of console access, template listings, and network statistics collection.”
-</em>
+</div>
 
 \- Vladimir Petrov, CloudStack PMC Member, 4.22.2 Release Manager
 </div>

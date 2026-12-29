@@ -10,7 +10,7 @@ Mature Open Source Enterprise Cloud platform powers billions of dollars in trans
 
 Wakefield, MA —NN May 2020— The Apache Software Foundation (ASF), the all-volunteer developers, stewards, and incubators of more than 350 Open Source projects and initiatives, announced today Apache® CloudStack® 4.14, the latest version of the mature, turnkey enterprise Cloud orchestration platform.
 
-<!-- truncate -->
+{/* truncate */}
 
 Apache CloudStack includes the entire "stack" of features in an IaaS cloud: compute orchestration, Network-as-a-Service, user and account management, full and open native API, resource accounting, and a first-class user interface.
 

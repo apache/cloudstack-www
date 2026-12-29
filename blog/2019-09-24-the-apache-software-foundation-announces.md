@@ -8,7 +8,7 @@ Mature Open Source Enterprise Cloud platform powers billions of dollars in trans
 
 Wakefield, MA - 24 Sept 2019.  The Apache Software Foundation (ASF), the all-volunteer developers, stewards, and incubators of more than 350 Open Source projects and initiatives, announced today Apache® CloudStack® v4.13, the latest version of the turnkey enterprise Cloud orchestration platform.
 
-<!-- truncate -->
+{/* truncate */}
 
 Apache CloudStack is the proven, highly scalable, and easy-to-deploy IaaS platform used for rapidly creating private, public, and hybrid Cloud environments. Thousands of large-scale public Cloud providers and enterprise organizations use Apache CloudStack to enable billions of dollars worth of business transactions annually across their clouds.
 

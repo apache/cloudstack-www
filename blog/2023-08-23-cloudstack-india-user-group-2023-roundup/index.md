@@ -18,7 +18,7 @@ This roundup blog shares session recordings and slides from the user group.
 Click the following link to see the photos taken from the user group:
 https://photos.google.com/share/AF1QipMf5oiut3pZr8vB3kk_LiCzLgjglxJxkUYmaHoMPHrIb6m8Hu9X7QrUMI90S9odYQ?key=SlRuZjRfdGFSR1pKWGVGMV83eUt1R1ZwallrSG9n
 
-<!-- truncate -->
+{/* truncate */}
 
 <h2>Sessions</h2>
 

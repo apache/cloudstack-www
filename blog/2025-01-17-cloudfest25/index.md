@@ -21,7 +21,7 @@ infrastructure professionals, CloudFest offers an ideal platform to
 connect with industry leaders, share insights, and highlight how
 Apache CloudStack is driving innovation in cloud computing.
 
-<!-- truncate -->
+{/* truncate */}
 
 <div className="row">
 <div className="col col--4">

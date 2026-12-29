@@ -18,7 +18,7 @@ connections.
 
 Below you can find the session recordings and slides from the user group.
 
-<!-- truncate -->
+{/* truncate */}
 
 **Access each session's slides by clicking onto the presentation graphic.**
 

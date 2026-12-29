@@ -10,6 +10,9 @@ const config = {
   url: 'https://cloudstack.apache.org',
   baseUrl: '/',
   onBrokenLinks: 'log',
+  future: {
+    v4: true,
+  },
   markdown: {
     hooks: {
       onBrokenMarkdownLinks: 'throw',

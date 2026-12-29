@@ -14,7 +14,7 @@ This event will bring together members of the European CloudStack community for 
 
 This edition of CSEUG is supported by [ShapeBlue](https://www.shapeblue.com/) and [StorPool Storage](https://storpool.com/).
 
-<!-- truncate -->
+{/* truncate */}
 
 <div class="col col-3 col-lg text-center">
 <a class="button button--primary" href="https://www.eventbrite.com/e/autumn-edition-cloudstack-european-user-group-2025-tickets-1366848914899?aff=oddtdtcreator" target="_blank">Register Now</a>
@@ -24,9 +24,9 @@ This edition of CSEUG is supported by [ShapeBlue](https://www.shapeblue.com/) an
 
 The Call for presentations is open! We're looking for session proposals that highlight technical insights, real-world user stories, best practices, new features, and innovative approaches to open-source cloud technology.
 
-<b>
+<div className="fw-bold">
 Submit your session proposal using the button below for an opportunity to share your insights with the global CloudStack community. Please note that the CFP closes on August 1st.
-</b>
+</div>
 
 <br/><br/>
 

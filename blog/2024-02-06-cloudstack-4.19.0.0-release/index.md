@@ -15,7 +15,7 @@ Apache CloudStack 4.19 is the most recent release of the cloud management platfo
 It comes as a product of extensive contributions from the development community and
 is a LTS release, guaranteeing ongoing maintenance and support for a period of 18 months.
 
-<!-- truncate -->
+{/* truncate */}
 
 The 4.19 release contains 314 new features, improvements and bug fixes since 4.18, 26 of
 these being major features. Some of the highlighted features include:

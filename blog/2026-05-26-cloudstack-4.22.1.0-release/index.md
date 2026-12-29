@@ -15,7 +15,7 @@ The Apache CloudStack project is pleased to announce the release of CloudStack 4
 
 The CloudStack 4.22.1.0 release is a maintenance release as part of its 4.22.x LTS branch and contains around 290 fixes and improvements since the CloudStack 4.22.0.0 release. Some of the highlights include:
 
-<!-- truncate -->
+{/* truncate */}
 
 · VMware-to-KVM migration fixes and improvements, including VDDK support and guest OS handling
 
@@ -94,11 +94,11 @@ https://www.shapeblue.com/cloudstack-packages/
 
 </div>
 <div className="col col--9">
-<em>
+<div className="fst-italic">
 “Apache CloudStack 4.22.1.0 is the first maintenance update for the 4.22.x LTS branch, delivering close to 290 fixes and enhancements aimed at improving platform stability, performance, and operational efficiency. The release introduces several improvements across VMware-to-KVM migration workflows, KVM Host HA, B&R operations, snapshots, networking, storage integrations, and VM lifecycle management. Enhancements such as improved GPU and PCI controller handling, Proxmox extension configurability, default UEFI support on KVM hosts, and expanded SharedMountPoint capabilities further strengthen the platform for modern cloud deployments.
 
 This release reflects the continuous efforts of the Apache CloudStack community to improve the day-to-day operational experience for cloud operators and service providers running production environments at scale, while remaining committed to the project’s long-term sustainability and continued growth.”
-</em>
+</div>
 
 \- Suresh Kumar Anaparti, CloudStack Committer & PMC Member, 4.22.1 Release Manager
 </div>

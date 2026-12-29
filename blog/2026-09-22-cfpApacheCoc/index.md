@@ -18,7 +18,7 @@ developers, users, contributors and committers from across the Apache ecosystem
 for four days of technical sessions, real-world experiences and open-source
 collaboration. foster discussion, collaboration, and new ideas across projects.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## A Dedicated Apache CloudStack Track
 

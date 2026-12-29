@@ -22,7 +22,7 @@ charge](https://www.meetup.com/india-cloudstack-user-group/events/294738405).
 <br/>
 <br/>
 
-<!-- truncate -->
+{/* truncate */}
 
 The **[Call for
 Presentations](https://docs.google.com/forms/d/1eRWD8pWosgOavD2hhn0mSUSyRpqjtbEWHmPY-NqXYIQ/viewform?edit_requested=true)

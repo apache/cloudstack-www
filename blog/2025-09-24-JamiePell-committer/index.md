@@ -15,7 +15,7 @@ interview, he shares insights into his contributions beyond code,
 offers advice for newcomers looking to get involved, discusses the
 value of companies sharing their CloudStack use cases, and more.
 
-<!-- truncate -->
+{/* truncate */}
 
 ##### Introduce yourself in a few words and what your job role/company is
 

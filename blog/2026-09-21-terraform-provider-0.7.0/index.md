@@ -18,7 +18,7 @@ Terraform is an open-source infrastructure-as-code software tool that provides a
 Apache CloudStack Terraform Provider v0.7.0 comes packed with several new features, enhancements, and bug fixes to make it even more robust and reliable.
 Some of the highlights include:
 
-<!-- truncate -->
+{/* truncate */}
 
 - Added support for GPU - gpu_card and vgpu_profile data sources, and GPU on service offerings
 

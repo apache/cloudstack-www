@@ -14,7 +14,7 @@ Apache CloudStack project announces the release of LTS security releases
 addresses CVE-2024-38346 and CVE-2024-39864, both of severity rating
 'important', explained below.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## [CVE-2024-38346](https://www.cve.org/CVERecord?id=CVE-2024-38346): Unauthenticated cluster service port leads to remote execution
 

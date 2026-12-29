@@ -13,7 +13,7 @@ We're revealing the full agenda for [the upcoming CloudStack European User Group
 
 From building Tier 1 infrastructure and exploring the future of orchestration, to enabling scientific research and rethinking performance metrics—there’s something for everyone. Whether you're a developer, architect, or decision-maker, this event is your opportunity to connect, learn, and shape the future of Apache CloudStack.
 
-<!-- truncate -->
+{/* truncate */}
 
 ###### 10:00 - 10:30    Registration and Morning Coffee
 

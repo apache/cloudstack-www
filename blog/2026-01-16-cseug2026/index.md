@@ -25,7 +25,7 @@ ecosystem.
 <a class="button button--primary" href="https://www.eventbrite.co.uk/e/cloudstack-european-user-group-2026-tickets-1980615585533?aff=oddtdtcreator" target="_blank">Register Now</a>
 </div>
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Who the CloudStack European User Group is For
 

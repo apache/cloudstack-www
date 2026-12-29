@@ -14,7 +14,7 @@ The CloudStack 4.21 release is the most recent release of the cloud management p
 
 The 4.21 release contains 15 new features, around 40 improvements and more than 150 bug fixes since 4.20. Some of the highlights include:
 
-<!-- truncate -->
+{/* truncate */}
 
 · CloudStack Extensions Framework and Orchestrate Anything extension, with built-in extensions for Proxmox and Hyper-V
 
@@ -95,13 +95,13 @@ https://www.shapeblue.com/packages/
 
 </div>
 <div className="col col--9">
-<em>
+<div className="fst-italic">
 “Apache CloudStack 4.21.0 is a Regular (non-LTS) release after a long time, with the last one being 4.12.0 in April 2019. This release introduces exciting new features designed to help organizations build faster, more efficient clouds while simplifying their management. The 4.21.0 release is a joint effort of the whole community for the last six months and more – with contributors and committers from around the world collaborating on feature
 
 development and code quality. Operators and users can now explore GPU workloads, integrate external systems through the new extensibility framework, and benefit from many other enhancements.
 
 The Apache CloudStack community is observing an accelerated shift of Cloud Service Providers and Private Cloud builders towards open, transparent, and community-led cloud computing platforms. Our collective focus remains on ensuring the long-term sustainability and growth of the project.”
-</em>
+</div>
 
 \- Suresh Kumar Anaparti, CloudStack Committer & PMC, 4.21 Release Manager
 </div>

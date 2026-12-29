@@ -14,7 +14,7 @@ The CloudStack 4.23 release is the most recent release of the cloud management p
 
 The 4.23 release contains 9 new features, around 20 improvements and more than 120 bug fixes since the 4.22.0.0 release. Some of the highlights include:
 
-<!-- truncate -->
+{/* truncate */}
 
 · CLVM (Clustered LVM) Enhancements for KVM
 

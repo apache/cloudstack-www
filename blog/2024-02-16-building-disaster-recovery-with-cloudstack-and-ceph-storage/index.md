@@ -11,7 +11,7 @@ slug: disaster-recovery-cloudstack-ceph
 [StackBill](https://www.stackbill.com/) is a provider of self-service intuitive Cloud Management Portals (CMP) designed to meet the diverse needs of data centers, enterprises, telecom companies, and cloud service providers. The company has leveraged the capabilities of Apache CloudStack to deliver a robust and scalable cloud infrastructure management solution to their customers. They also  developed is a Disaster Recovery solution, based on Apache CloudStack and Ceph.
 
 
-<!-- truncate -->
+{/* truncate */}
 
 ## StackBill’s Cloud Management Portal for Apache CloudStack
 

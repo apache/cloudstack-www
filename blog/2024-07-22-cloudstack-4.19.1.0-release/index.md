@@ -15,7 +15,7 @@ The CloudStack 4.19.1.0 release is a maintenance release as part of its
 4.19.x LTS branch and contains more than 300 fixes and improvements
 since the CloudStack 4.19.0.0 release. Some of the highlights include:
 
-<!-- truncate -->
+{/* truncate */}
 
 * Improvements for VMware migration to KVM
 * Support to manage/unmanage DATA volume of a primary storage on KVM

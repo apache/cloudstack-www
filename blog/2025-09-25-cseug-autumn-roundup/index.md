@@ -15,7 +15,7 @@ experiences from the field. With a full agenda of technical talks and
 community discussions, the event once again highlighted the strength
 of collaboration in the CloudStack ecosystem.
 
-<!-- truncate -->
+{/* truncate */}
 
 <div class="col col-3 col-lg text-center">
   <a class="button button--primary" href="https://www.youtube.com/playlist?list=PLnIKk7GjgFlYq0GjNqEhYt6UhQT3lH3YB" target="_blank">Watch Session Recordings</a>

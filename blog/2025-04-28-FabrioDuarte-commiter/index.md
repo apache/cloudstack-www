@@ -14,7 +14,7 @@ professional background, his contributions to the CloudStack project,
 advice on how to get involved in the project, and more! Click the
 button below to see the current project member list.
 
-<!-- truncate -->
+{/* truncate */}
 
 <div class="col col-3 col-lg text-center">
 <a class="button button--primary" href="https://cloudstack.apache.org/who" target="_blank">Project members</a>

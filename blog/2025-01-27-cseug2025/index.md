@@ -17,7 +17,7 @@ our open-source cloud technology. This year’s CSEUG is sponsored by
 [proIO](https://www.proio.com/) and [LINBIT](https://linbit.com/), who
 will also be the local event host.
 
-<!-- truncate -->
+{/* truncate */}
 
 <div class="col col-3 col-lg text-center">
 <a class="button button--primary" href="https://www.eventbrite.com/e/cloudstack-european-user-group-2025-vienna-austria-tickets-1217321664869?aff=oddtdtcreator" target="_blank">Register Now</a>

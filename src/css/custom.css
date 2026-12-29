@@ -7,6 +7,9 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Open+Sans:wght@300;400;700&display=swap');
 
+/* Same layer as Infima, so that these styles don't override the styles of the Docusaurus components. */
+@layer docusaurus.infima {
+
 /* You can override the default Infima variables here. */
 :root {
   --ifm-color-primary: #2d9ed2;
@@ -69,7 +72,6 @@
     font-size: 1.2rem;
     font-weight: 700;
     line-height: inherit;
-    margin-left: calc(-.5 * var(width));
 }
 
 /* style.css from the ui dev */
@@ -230,75 +232,6 @@ h1 {
 }
 .card-text {
 	min-height: 120px;
-}
-
-/* Powers section mobile optimizations */
-@media only screen and (max-width: 768px) {
-    .powers {
-        padding-top: 1rem !important;
-        padding-bottom: 1rem !important;
-        background: none !important;
-    }
-
-    .powers .row {
-        margin-left: -0.5rem;
-        margin-right: -0.5rem;
-    }
-
-    .powers .col-lg-4,
-    .powers .col-md-6 {
-        padding-left: 0.5rem;
-        padding-right: 0.5rem;
-        margin-bottom: 0.5rem;
-    }
-
-    .powers .col-lg-4:last-child,
-    .powers .col-md-6:last-child {
-        margin-bottom: 0;
-    }
-
-    .powers .power-card {
-        background-color: transparent !important;
-        margin-bottom: 0.5rem !important;
-        padding: 1rem !important;
-    }
-
-    .powers .power-card .card-text {
-        min-height: auto !important;
-        margin-bottom: 0.75rem !important;
-    }
-}
-
-/* Powers section small mobile optimizations */
-@media only screen and (max-width: 576px) {
-    .powers {
-        padding-top: 0.5rem !important;
-        padding-bottom: 0.5rem !important;
-        background: none !important;
-    }
-
-    .powers .row {
-        margin-left: -0.25rem;
-        margin-right: -0.25rem;
-    }
-
-    .powers .col-lg-4,
-    .powers .col-md-6 {
-        padding-left: 0.25rem;
-        padding-right: 0.25rem;
-        margin-bottom: 0.25rem;
-    }
-
-    .powers .power-card {
-        background-color: transparent !important;
-        margin-bottom: 0.25rem !important;
-        padding: 0.75rem !important;
-    }
-
-    .powers .power-card .card-text {
-        min-height: auto !important;
-        margin-bottom: 0.5rem !important;
-    }
 }
 
 /* solves */
@@ -767,158 +700,6 @@ iframe {
 	width: 60px;
 	margin: 0;
 	background-color: #2AA5DC;
-}
-
-/* responsive */
-
-@media only screen and (min-width: 1024px) {
-	.header-homepage {
-		padding-top: 180px;
-	}
-	.events {
-		background: url('img/blue_splash_v2.png') no-repeat calc(50% + 600px) 600px;
-	}
-
-	/* kubernetes */
-	.nav-justified > .nav-link {
-	  	flex-basis: auto;
-	}
-}
-
-@media only screen and (max-width: 960px) {
-	.top-search {
-		width: 100%;
-	}
-	.header-homepage {
-		padding-top: 80px;
-	}
-	.section-title {
-		font-size: 1.75rem;
-		line-height: 2rem;
-		text-align: center;
-	}
-	.partners-holder {
-	    overflow-x: scroll;
-	    margin-top: 50px;
-	    padding: 0px 5px 0px;
-	}
-	.partners {
-		justify-content: left;
-		-ms-overflow-style: none;
-		scrollbar-width: none;
-	}
-	.partners::-webkit-scrollbar {
-		display: none;
-	}
-	.partners img {
-	    margin-right: 20px;
-	    width: 100%;
-	}
-	.img-release {
-		margin: 50px 0;
-	}
-	.take {
-		width: 95%;
-		padding: 10px;
-		border-radius: 20px;
-		text-align: center;
-	}
-	.margin-first, .margin-second, .margin-third {
-		margin-top: 50px;
-	}
-	.load-more {
-		margin-bottom: 5px;
-	}
-	.events-btn-margin {
-		margin: 15px 5px 20px;
-	}
-	.center-buttons {
-		text-align: center;
-	}
-}
-
-@media only screen and (max-width: 480px) {
-	.btn-size {
-		padding: 10px 0;
-		width: 150px;
-		font-size: 1rem;
-	}
-	h1 {
-		text-align: center;
-	}
-	.margin-first, .margin-second, .margin-third {
-		margin-top: 0;
-	}
-	.light-blue, .dark-blue {
-		padding: 30px 10px;
-	}
-	.px18 {
-		font-size: 1rem;
-		padding-left: 0.75rem;
-		padding-right: 0.75rem;
-	}
-	.events-img {
-		width: 100%;
-		margin-bottom: 15px;
-	}
-	.events-overview-img {
-	    height: auto;
-	}
-	.horizontal-card {
-		text-align: center;
-	}
-	footer {
-		padding: 30px 0 10px;
-	}
-	/* kubernetes */
-	.k-subtitle {
-		text-align: center;
-	}
-	.mtm50 {
-		margin-top: 10px;
-	}
-	.bgr-gray {
-		padding-top: 20px;
-	}
-	iframe {
-		height: 220px;
-		margin-top: 30px;
-	}
-	.right-banner {
-		background-position: right bottom;
-	}
-	.m80px {
-		margin: 40px 0;
-	}
-	/* cloud stack */
-	.header-cloud {
-		padding-bottom: 50px;
-	}
-	.header-cloud h1 {
-		font-size: 2.5rem;
-	}
-	.bg-none {
-		padding: 30px 0 0;
-	}
-	/* integrations	*/
-	.grey-splash {
-		padding: 100px 0 50px;
-	}
-	.carousel-control-next {
-		right: calc(30px);
-	}
-	.carousel-control-prev {
-		left: calc(30px);
-	}
-        .community light-blue {
-            padding: 0px 5px 0px;
-        }
-        .join-card {
-	    border-radius: 8px;
-	    padding: 5px 5px 5px;
-	    margin-right: 0px;
-	    margin-bottom: 10px;
-        }
 }
 
 /* bootstrap.css from the dev */
@@ -3993,4 +3774,227 @@ textarea.form-control-lg{min-height:calc(1.5em + 1rem + calc(var(--bs-border-wid
   .main-wrapper > div {
     background-color: transparent !important;
   }
+}
+
+/* Powers section mobile optimizations */
+@media only screen and (max-width: 768px) {
+    .powers {
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+        background: none !important;
+    }
+
+    .powers .row {
+        margin-left: -0.5rem;
+        margin-right: -0.5rem;
+    }
+
+    .powers .col-lg-4,
+    .powers .col-md-6 {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .powers .col-lg-4:last-child,
+    .powers .col-md-6:last-child {
+        margin-bottom: 0;
+    }
+
+    .powers .power-card {
+        background-color: transparent !important;
+        margin-bottom: 0.5rem !important;
+        padding: 1rem !important;
+    }
+
+    .powers .power-card .card-text {
+        min-height: auto !important;
+        margin-bottom: 0.75rem !important;
+    }
+}
+
+/* Powers section small mobile optimizations */
+@media only screen and (max-width: 576px) {
+    .powers {
+        padding-top: 0.5rem !important;
+        padding-bottom: 0.5rem !important;
+        background: none !important;
+    }
+
+    .powers .row {
+        margin-left: -0.25rem;
+        margin-right: -0.25rem;
+    }
+
+    .powers .col-lg-4,
+    .powers .col-md-6 {
+        padding-left: 0.25rem;
+        padding-right: 0.25rem;
+        margin-bottom: 0.25rem;
+    }
+
+    .powers .power-card {
+        background-color: transparent !important;
+        margin-bottom: 0.25rem !important;
+        padding: 0.75rem !important;
+    }
+
+    .powers .power-card .card-text {
+        min-height: auto !important;
+        margin-bottom: 0.5rem !important;
+    }
+}
+
+/* responsive */
+
+@media only screen and (min-width: 1024px) {
+	.header-homepage {
+		padding-top: 180px;
+	}
+	.events {
+		background: url('img/blue_splash_v2.png') no-repeat calc(50% + 600px) 600px;
+	}
+
+	/* kubernetes */
+	.nav-justified > .nav-link {
+	  	flex-basis: auto;
+	}
+}
+
+@media only screen and (max-width: 960px) {
+	.top-search {
+		width: 100%;
+	}
+	.header-homepage {
+		padding-top: 80px;
+	}
+	.section-title {
+		font-size: 1.75rem;
+		line-height: 2rem;
+		text-align: center;
+	}
+	.partners-holder {
+	    overflow-x: scroll;
+	    margin-top: 50px;
+	    padding: 0px 5px 0px;
+	}
+	.partners {
+		justify-content: left;
+		-ms-overflow-style: none;
+		scrollbar-width: none;
+	}
+	.partners::-webkit-scrollbar {
+		display: none;
+	}
+	.partners img {
+	    margin-right: 20px;
+	    width: 100%;
+	}
+	.img-release {
+		margin: 50px 0;
+	}
+	.take {
+		width: 95%;
+		padding: 10px;
+		border-radius: 20px;
+		text-align: center;
+	}
+	.margin-first, .margin-second, .margin-third {
+		margin-top: 50px;
+	}
+	.load-more {
+		margin-bottom: 5px;
+	}
+	.events-btn-margin {
+		margin: 15px 5px 20px;
+	}
+	.center-buttons {
+		text-align: center;
+	}
+}
+
+@media only screen and (max-width: 480px) {
+	.btn-size {
+		padding: 10px 0;
+		width: 150px;
+		font-size: 1rem;
+	}
+	h1 {
+		text-align: center;
+	}
+	.margin-first, .margin-second, .margin-third {
+		margin-top: 0;
+	}
+	.light-blue, .dark-blue {
+		padding: 30px 10px;
+	}
+	.px18 {
+		font-size: 1rem;
+		padding-left: 0.75rem;
+		padding-right: 0.75rem;
+	}
+	.events-img {
+		width: 100%;
+		margin-bottom: 15px;
+	}
+	.events-overview-img {
+	    height: auto;
+	}
+	.horizontal-card {
+		text-align: center;
+	}
+	footer {
+		padding: 30px 0 10px;
+	}
+	/* kubernetes */
+	.k-subtitle {
+		text-align: center;
+	}
+	.mtm50 {
+		margin-top: 10px;
+	}
+	.bgr-gray {
+		padding-top: 20px;
+	}
+	iframe {
+		height: 220px;
+		margin-top: 30px;
+	}
+	.right-banner {
+		background-position: right bottom;
+	}
+	.m80px {
+		margin: 40px 0;
+	}
+	/* cloud stack */
+	.header-cloud {
+		padding-bottom: 50px;
+	}
+	.header-cloud h1 {
+		font-size: 2.5rem;
+	}
+	.bg-none {
+		padding: 30px 0 0;
+	}
+	/* integrations	*/
+	.grey-splash {
+		padding: 100px 0 50px;
+	}
+	.carousel-control-next {
+		right: calc(30px);
+	}
+	.carousel-control-prev {
+		left: calc(30px);
+	}
+        .community light-blue {
+            padding: 0px 5px 0px;
+        }
+        .join-card {
+	    border-radius: 8px;
+	    padding: 5px 5px 5px;
+	    margin-right: 0px;
+	    margin-bottom: 10px;
+        }
+}
+
 }

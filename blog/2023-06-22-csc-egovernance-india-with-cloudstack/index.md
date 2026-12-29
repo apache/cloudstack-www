@@ -14,7 +14,7 @@ points of essential public utility services, social welfare schemes, healthcare,
 financial, education and agricultural services, apart from host of B2C services
 to citizens in rural and remote areas of the country.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## CSC e-Governance India with CloudStack
 
