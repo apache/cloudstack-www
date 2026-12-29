@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Meet the Community - Slavka Peleva
 tags: [community]

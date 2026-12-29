@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Apache CloudStack Weekly News - 24 July 2013
 

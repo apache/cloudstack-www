@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Apache CloudStack 4.0.1-incubating Released
 

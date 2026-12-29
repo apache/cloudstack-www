@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Apache CloudStack 4.1.1 Released
 tags: [announcement]

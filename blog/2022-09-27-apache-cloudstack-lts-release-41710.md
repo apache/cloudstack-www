@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Apache CloudStack LTS Maintenance Release 4.17.1.0
 tags: [announcement]

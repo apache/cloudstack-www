@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: CloudStack and GitOps at Enterprise Scale – The Success of AT&T
 description: AT&T is a provider of telecommunications, media, and technology services.

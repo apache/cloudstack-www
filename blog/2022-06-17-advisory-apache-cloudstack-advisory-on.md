@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: "[ADVISORY] Apache CloudStack Advisory on KVM Shared Mount Point issues on version 4.17.0.0"
 tags: [announcement]

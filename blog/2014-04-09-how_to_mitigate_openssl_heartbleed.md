@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: How to Mitigate OpenSSL HeartBleed Vulnerability in Apache CloudStack
 tags: [announcement]

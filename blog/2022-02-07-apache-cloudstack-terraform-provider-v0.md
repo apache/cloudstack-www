@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Apache CloudStack Terraform Provider v0.4.0 Release
 tags: [announcement]

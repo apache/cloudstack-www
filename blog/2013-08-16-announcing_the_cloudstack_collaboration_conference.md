@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Announcing the CloudStack Collaboration Conference - Europe
 tags: [news]

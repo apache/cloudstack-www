@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: "[CVE-2014-7807] Apache CloudStack unauthenticated LDAP binds"
 tags: [announcement]

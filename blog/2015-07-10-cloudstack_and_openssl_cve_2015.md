@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: CloudStack and OpenSSL CVE-2015-1793
 tags: [announcement]

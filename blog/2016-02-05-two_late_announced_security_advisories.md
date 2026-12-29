@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Two late-announced security advisories
 

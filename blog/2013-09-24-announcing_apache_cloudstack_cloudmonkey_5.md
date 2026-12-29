@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Announcing Apache CloudStack CloudMonkey 5.0.0!
 tags: [announcement]

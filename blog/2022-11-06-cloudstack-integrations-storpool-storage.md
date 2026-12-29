@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: 'CloudStack Integrations: StorPool Storage - High-performance primary storage platform'
 tags: [case-studies]

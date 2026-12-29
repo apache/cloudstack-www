@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: CloudStack and the "Ghost" glibc vulnerability
 tags: [announcement]

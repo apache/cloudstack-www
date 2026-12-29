@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Dnsmasq Vulnerabilities Advisory for CloudStack
 tags: [announcement]

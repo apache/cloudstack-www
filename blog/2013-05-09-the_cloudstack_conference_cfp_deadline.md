@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: The CloudStack Conference CFP Deadline is Approaching! Submit Talks by Sunday
 

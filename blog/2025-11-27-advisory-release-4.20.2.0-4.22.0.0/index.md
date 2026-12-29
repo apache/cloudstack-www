@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: "[ADVISORY] Security Improvements in Apache CloudStack 4.20.2.0 and 4.22.0.0"
 tags: [announcement]

@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: "[CVE-2013-6398] CloudStack Virtual Router stop/start modifies firewall rules allowing additional access"
 tags: [announcement]

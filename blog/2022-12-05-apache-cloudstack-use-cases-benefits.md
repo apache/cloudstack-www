@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: Apache CloudStack Use Cases, Benefits and its Projected Future
 tags: [community]

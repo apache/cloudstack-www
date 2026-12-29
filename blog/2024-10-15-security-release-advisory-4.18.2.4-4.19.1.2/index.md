@@ -1,4 +1,6 @@
 ---
+mdx:
+  format: md
 layout: post
 title: "[ADVISORY] Apache CloudStack LTS Security Releases 4.18.2.4 and 4.19.1.2"
 tags: [announcement]
