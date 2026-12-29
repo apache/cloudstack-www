@@ -62,4 +62,4 @@ ii  openssl                              1.0.1e-2+deb7u6                  i386  
 
 <p>For Apache CloudStack installations that secure the web-based user-interface with SSL, these may also be vulnerable to HeartBleed, but that is outside the scope of this blog post. We recommend testing your installation with [1] to determine if you need to patch/upgrade the SSL library used by any web servers (or other SSL-based services) you use.</p>
 
-<a target="_new" href="http://filippo.io/Heartbleed/">http://filippo.io/Heartbleed/</a>
+[http://filippo.io/Heartbleed/](http://filippo.io/Heartbleed/)

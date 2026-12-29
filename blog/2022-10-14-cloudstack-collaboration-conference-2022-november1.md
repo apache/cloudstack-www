@@ -13,9 +13,9 @@ The global Apache CloudStack community is hosting its major annual event - Cloud
 
 The hybrid event is aimed at developers, operators and users to discuss and evolve the open-source software project, its functionality and real-world operability. This event will introduce you to the CloudStack family, community leaders, project members and contributors.
 
-CloudStack Collaboration Conference is free to attend and open to anybody who wants to learn more about one of the most powerful Apache Software Foundation projects. The registration can be accessed here - <a href="https://events.hubilo.com/cloudstack-collaboration-conference-2022/register">https://events.hubilo.com/cloudstack-collaboration-conference-2022/register</a>.
+CloudStack Collaboration Conference is free to attend and open to anybody who wants to learn more about one of the most powerful Apache Software Foundation projects. The registration can be accessed here - [https://events.hubilo.com/cloudstack-collaboration-conference-2022/register](https://events.hubilo.com/cloudstack-collaboration-conference-2022/register).
 
-The event's schedule was released earlier this week, seeing speakers from all over the world. In total, there will be 38 sessions with 45 speakers. You can find detailed information on the event, including the schedule, visa information, hotel recommendations, speakers and more on the event's official website - <a href="https://www.cloudstackcollab.org/">https://www.cloudstackcollab.org/</a>.
+The event's schedule was released earlier this week, seeing speakers from all over the world. In total, there will be 38 sessions with 45 speakers. You can find detailed information on the event, including the schedule, visa information, hotel recommendations, speakers and more on the event's official website - [https://www.cloudstackcollab.org/](https://www.cloudstackcollab.org/).
 
 One of the most anticipated talks is the Keynote, hosted by Simon Weller, VP of Apache CloudStack. You can expect more information on this to be released soon on the official event website.
 

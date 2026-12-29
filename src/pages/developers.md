@@ -44,8 +44,7 @@ report (where you will attach your patch) or are submitting a fix for a known
 bug. If you find a bug and would like to fix it, that's awesome! Please be sure
 to file the bug too, though.
 
-If you want to add a feature, you should bring it up for discussion on the <a
-href="mailto:dev@cloudstack.apache.org">dev@cloudstack.apache.org</a> mailing
+If you want to add a feature, you should bring it up for discussion on the [dev@cloudstack.apache.org](mailto:dev@cloudstack.apache.org) mailing
 list before implementing it. This ensures that it meshes with the plans that
 other contributors have for Apache CloudStack, and that you're not doing
 redundant work. Other developers may also have ideas for the feature or
@@ -60,8 +59,7 @@ project.
 
 ### Fork the code
 
-In your browser, navigate to: <a
-href="https://github.com/apache/cloudstack">https://github.com/apache/cloudstack</a>.
+In your browser, navigate to: [https://github.com/apache/cloudstack](https://github.com/apache/cloudstack).
 
 Fork the repository by clicking on the 'Fork' button on the top right hand side.
 The fork will happen and you will be taken to your own

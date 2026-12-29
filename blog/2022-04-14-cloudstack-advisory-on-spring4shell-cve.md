@@ -18,4 +18,4 @@ CloudStack is not affected by Spring4Shell RCE and these CVEs because it isn't d
 
 As part of the Apache CloudStack project's routine maintenance and release efforts, a pull request towards the next 4.17 LTS release (4.17.0.0 milestone) that upgrades the spring-framework dependency to the latest v5.3.18 has been merged:
 
-<a href="https://github.com/apache/cloudstack/pull/6250/files" target="_blank" rel="noopener">https://github.com/apache/cloudstack/pull/6250/files</a>
+[https://github.com/apache/cloudstack/pull/6250/files](https://github.com/apache/cloudstack/pull/6250/files)

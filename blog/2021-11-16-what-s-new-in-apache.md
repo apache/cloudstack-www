@@ -93,10 +93,10 @@ Finally, CloudStack 4.16 sees an overhaul of the products documentation to refle
 
 <h2>Documentation and Downloads</h2>
 
-The full list of new features can be found in the project release notes at <a href="https://docs.cloudstack.apache.org/en/4.16.0.0/releasenotes/changes.html">https://docs.cloudstack.apache.org/en/4.16.0.0/releasenotes/changes.html</a>
+The full list of new features can be found in the project release notes at [https://docs.cloudstack.apache.org/en/4.16.0.0/releasenotes/changes.html](https://docs.cloudstack.apache.org/en/4.16.0.0/releasenotes/changes.html)
 
-The CloudStack documentation includes upgrade instructions from previous versions of Apache CloudStack, and can be found at: <a href="https://docs.cloudstack.apache.org/en/4.16.0.0/upgrading/index.html">https://docs.cloudstack.apache.org/en/4.16.0.0/upgrading/index.html</a>
+The CloudStack documentation includes upgrade instructions from previous versions of Apache CloudStack, and can be found at: [https://docs.cloudstack.apache.org/en/4.16.0.0/upgrading/index.html](https://docs.cloudstack.apache.org/en/4.16.0.0/upgrading/index.html)
 
-The official installation, administration and API documentation for each of the releases are available on our documentation page: <a href="https://docs.cloudstack.apache.org/">https://docs.cloudstack.apache.org/</a>
+The official installation, administration and API documentation for each of the releases are available on our documentation page: [https://docs.cloudstack.apache.org/](https://docs.cloudstack.apache.org/)
 
-Download the new release here: <a href="https://cloudstack.apache.org/downloads.html">https://cloudstack.apache.org/downloads.html</a>
+Download the new release here: [https://cloudstack.apache.org/downloads.html](https://cloudstack.apache.org/downloads.html)
