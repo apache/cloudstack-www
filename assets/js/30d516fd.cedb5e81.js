@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkwebsite=globalThis.webpackChunkwebsite||[]).push([[77808],{53205(s){s.exports=JSON.parse('{"label":"case-studies","permalink":"/blog/tags/case-studies","allTagsPath":"/blog/tags","count":13}')}}]);
