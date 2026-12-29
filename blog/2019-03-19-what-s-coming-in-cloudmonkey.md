@@ -19,7 +19,7 @@ Over the past two years, several attempts have been made to make the code compat
 <br/>
 During 2018, two Go-based ports were written using two different readline and prompt libraries. The alpha / beta builds were shared with the community who tested them, reported bugs and provided valuable feedback (especially around tab-completion) which drove the final implementation. With the new rewrite CloudMonkey (for the first time) ships as a single executable file for Windows which can be easily installed and used having mostly the same user experience one would get on Linux or Mac OSX. The rewrite aims to maintain command-line tool backward compatibility as a drop-in replacement for the legacy Python-based CloudMonkey (i.e. shell scripts using legacy CloudMonkey can also use the modern CloudMonkey cmk). Legacy Python-based CloudMonkey will continue to be available for installation via pip but it will not be maintained moving forward.
 <br/>
-CloudMonkey 6.0 requires a final round of testing and bug-fixing before the release process will commence. The beta binaries are available for testing <a href="https://github.com/apache/cloudstack-cloudmonkey/releases">here</a>.
+CloudMonkey 6.0 requires a final round of testing and bug-fixing before the release process will commence. The beta binaries are available for testing <a href="https://github.com/apache/cloudstack-cloudmonkey/releases" target="_blank" rel="noopener noreferrer">here</a>.
 <br/><br/>
 <b># Major changes in CloudMonkey 6.0</b>
 <br/>

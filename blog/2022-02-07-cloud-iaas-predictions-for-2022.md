@@ -25,14 +25,14 @@ slug: cloud-iaas-predictions-for-2022
 <p><em>- </em><strong>Sven Vogel, Senior Manager R&amp;D - Cloud and Infrastructure, <a href="https://www.ewerk.com/startseite" target="_blank">EWERK:</a></strong></p>
 <p><em>&ldquo;</em><em>Today, many infrastructure deployments are using open-source technology as a key component.&nbsp; Through 2025, more than 70% of enterprises will increase their IT spending on open-source software, compared with their current IT spending, and by 2025, 75% of application development teams will implement software composition analysis tools in their workflow, up from 40% today, in order to minimize the security and licensing risks associated with open-source software. Source: <a href="https://www.gartner.com/doc/4004007" target="_blank">Gartner, <strong>Hype Cycle for Open-Source Software, 2021</strong></a>. </em></p>
 <p><em>I share this assumption but I would also like to point out that more and more open-source projects hardly get any support. Many commercial companies are using OSS but it&rsquo;s also important to understand that the industry needs to support the people who make the projects &nbsp;live.&rdquo; </em></p>
-<p>- <strong>Giles Sirett, CEO, <a href="https://www.shapeblue.com/">ShapeBlue:</a></strong></p>
+<p>- <strong>Giles Sirett, CEO, <a href="https://www.shapeblue.com/" target="_blank" rel="noopener noreferrer">ShapeBlue:</a></strong></p>
 <p><em>&ldquo;</em><em>Open-source is here to stay - there is no better software model for innovation and long-term sustainability. However, far too many companies do not have a solid strategy on open-source. They use open-source software but do not understand the open-source model and how to engage in that model. The recent Log4J vulnerability demonstrated this perfectly. I expect to see many organisations finally thinking about how to properly run open-source in their environments and recognising that they can&rsquo;t just install the software and forget&rdquo;</em></p>
 <p>&nbsp;</p>
 <h2>Kubernetes</h2>
 <p>The approach to delivering microservices and containerized applications in recent years changed completely the way we design, develop, and run web applications. New principles enable developers to create cloud-native applications using Kubernetes which side-by-side with open-source, is a hot topic for most Apache CloudStack community members who share their visions.</p>
 <p>- <a href="https://www.linkedin.com/in/gabriel-beims-brascher/" target="_blank"><strong>Gabriel Beims Br&auml;scher, VP Apache CloudStack</strong></a><strong>:</strong></p>
 <p><em>&ldquo;We already see significant growth in deployed containerized workloads and there is no reason to believe in 2022 it won't be a big deal. CloudStack also has been moving towards providing Kubernetes containers. This could trigger providers to start planning their move towards "containers as a service" as well.&rdquo;</em></p>
-<p>- <strong>Rohit Yadav, Principal Engineer, <a href="https://www.shapeblue.com/">ShapeBlue:</a></strong></p>
+<p>- <strong>Rohit Yadav, Principal Engineer, <a href="https://www.shapeblue.com/" target="_blank" rel="noopener noreferrer">ShapeBlue:</a></strong></p>
 <p><em>&ldquo;Kubernetes managed container-based workloads are becoming the new norm, and multi-arch container builds (same apps built as containers that can run on both x86, aarch64 etc. architectures) becoming easily available for most apps/software/packages will make this change and migration easier. For the end-users/developers at large, it doesn't / won't matter what tech/arch their workloads are running on.&rdquo; </em></p>
 <p>- <strong>Kshitish Purohit, Chief Product Officer, <a href="https://www.apiculus.com/" target="_blank">IndiQus Technologies</a>:</strong></p>
 <p><em>&ldquo;Kubernetes and cloud-native infrastructure will slowly start edging out virtualisation and traditional orchestration. And as this demand for cloud-native infrastructure grows, the older 'enterprise' mindset will need to make way for decentralisation and autonomy.&rdquo;</em></p>
@@ -41,12 +41,12 @@ slug: cloud-iaas-predictions-for-2022
 <p>&nbsp;</p>
 <h2>COVID Impact on Cloud / IaaS providers</h2>
 <p>Since the beginning of the COVID pandemic, we have seen a real impact in terms of life and workstyle. Inevitably two industries have developed the most during the pandemic - healthcare and IT. With the growing demand for XaaS,</p>
-<p>- <strong>Rohit Yadav, Principal Engineer, <a href="https://www.shapeblue.com/">ShapeBlue:</a></strong></p>
+<p>- <strong>Rohit Yadav, Principal Engineer, <a href="https://www.shapeblue.com/" target="_blank" rel="noopener noreferrer">ShapeBlue:</a></strong></p>
 <p><em>&ldquo;Due to covid, WFH and remote working have become the new norm, and are here for the long term. This means demand for everything to support this life (work) style will continue to grow, with an increased need for Data Centre and cloud resources. Providers in telecom, data centre, and cloud space will continue to cater to this growing demand.&rdquo; </em></p>
 <p><em>&nbsp;</em></p>
 <h2><em>&nbsp;A</em>RM Platform</h2>
 <p>Recently, Apple introduced the ARM M1 processor as a replacement for Intel in its products, and KVM and VMware already support virtualization based on ARM processors. What&rsquo;s next? Take a look at our predictions:</p>
-<p>- <strong>Rohit Yadav, Principal Engineer, <a href="https://www.shapeblue.com/">ShapeBlue:</a></strong></p>
+<p>- <strong>Rohit Yadav, Principal Engineer, <a href="https://www.shapeblue.com/" target="_blank" rel="noopener noreferrer">ShapeBlue:</a></strong></p>
 <p><em>&ldquo;On the consumer front, most mobile and IoT devices are already ARM-based. Apple are leading the charge with their Mx series chips-based laptops and computers, and I think other manufacturers will follow (I think AMD should certainly consider grabbing this early market). We should see more ARM-based laptops in the next 5-10 yrs. More of these consumer devices means more developers will start using ARM-based computers to create apps, services, etc. that run on ARM and generate a requirement for more ARM-based servers/cloud providers. The strategy that will lead change is to build the ecosystem which is appearing to be working; a good business/developer benefit is that you'll write apps that will then run on mobile, IoT, laptop/consumer computers, and also in the cloud.&rdquo;</em></p>
 <p>&nbsp;</p>
 <h2>Edge Computing, Blockchain and Green Cloud</h2>
@@ -62,14 +62,14 @@ slug: cloud-iaas-predictions-for-2022
 <p><em>&ldquo;It is not news, IPv4 is reaching its limit. And each year we see companies and services being moved towards IPv6. This includes recent movements in Kubernetes 1.23 where Dual-stack IPv4 / IPv6 Networking has reached general availability (GA), in the last quarter of 2021.&rdquo;</em></p>
 <p>&nbsp;</p>
 <h2>Market Dynamics</h2>
-<p>- <strong>Giles Sirett, CEO, <a href="https://www.shapeblue.com/">ShapeBlue:</a></strong></p>
+<p>- <strong>Giles Sirett, CEO, <a href="https://www.shapeblue.com/" target="_blank" rel="noopener noreferrer">ShapeBlue:</a></strong></p>
 <p><em>&ldquo;</em><em>The meteoritic growth in the IaaS market is well documented and predicted by most analysts to continue strongly through 2022. There are lots of different numbers flying around but most of the analysts seem to settle on a c.30% YoY growth for IaaS - taking it to near 100 billion markets in 2022.&nbsp; Interestingly, the market share for the hyperscalers remains constant at about 80% - as much as most service providers would love to have some of that 80%, that still leaves a 20 billion growth market for everybody else.&rdquo;</em></p>
 <p>- <strong>Ezequiel McGovern - <a href="https://www.arsat.com.ar/" target="_blank" rel="noopener">ARSAT</a>:</strong></p>
 <p><em>&ldquo;The concept of buying VMs will gradually change to buying Docker clusters (K8S) or similar solutions, so cloud managers have to prepare to provide services that are further away from the hypervisor.&rdquo;</em></p>
 <p>&nbsp;</p>
 <h2>Private Cloud No More</h2>
 <p>The private or on-premise cloud allows a company to run workloads in their private data center. It is increasingly common to see companies migrating their workloads to cloud providers, thus reducing CAPEX-related costs. See the prediction on this topic below.</p>
-<p>- <strong>Giles Sirett, CEO, <a href="https://www.shapeblue.com/">ShapeBlue:</a></strong></p>
+<p>- <strong>Giles Sirett, CEO, <a href="https://www.shapeblue.com/" target="_blank" rel="noopener noreferrer">ShapeBlue:</a></strong></p>
 <p><em>&ldquo;For a decade, the term private cloud has been used to describe a set of orchestrated/automated infrastructure components to give users a &ldquo;cloud-like&rdquo; experience of their own internal infra. Increasingly, environments such as this are being used as the foundation for automation - they become part of the plumbing instead of the end goal itself. I&rsquo;d therefore predict the term private-cloud starting to disappear from our lexicon.&rdquo;</em></p>
 <p>&nbsp;</p>
 <h2>Hybrid Cloud</h2>

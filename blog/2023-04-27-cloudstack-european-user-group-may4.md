@@ -16,7 +16,7 @@ Join technical talks, user stories, new features, integrations presentations and
 
 Become part of the CSEUG on May 4th, 2023!
 
-<a class="button button--primary" href="https://www.eventbrite.co.uk/e/cloudstack-european-user-group-2023-tickets-513821653397" >REGISTER FOR FREE</a>
+<a class="button button--primary" href="https://www.eventbrite.co.uk/e/cloudstack-european-user-group-2023-tickets-513821653397" target="_blank" rel="noopener noreferrer">REGISTER FOR FREE</a>
 
 <!-- truncate -->
 

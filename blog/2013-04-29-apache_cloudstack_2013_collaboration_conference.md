@@ -4,7 +4,7 @@ title: Apache CloudStack 2013 Collaboration Conference Call for Proposals
 
 slug: apache_cloudstack_2013_collaboration_conference
 ---
-<p><a href="/img/imported/ab378739-3c34-48ea-9495-2c49e23e58d6"><img src="/img/imported/ab378739-3c34-48ea-9495-2c49e23e58d6?t=true" alt="square-cloudmonkey.png" align="left" vspace="5" hspace="5"></img></a>We&#8217;re pleased to announce that the <a href="http://cloudstackcollab.org/CfP/">Call for Proposals</a> (CfP) for the second CloudStack Collaboration Conference is now open! The conference is being held in Santa Clara, CA from Sunday June 23 through Tuesday June 25.</p>
+<p><a href="/img/imported/ab378739-3c34-48ea-9495-2c49e23e58d6"><img src="/img/imported/ab378739-3c34-48ea-9495-2c49e23e58d6?t=true" alt="square-cloudmonkey.png" align="left" vspace="5" hspace="5"></img></a>We&#8217;re pleased to announce that the <a href="http://cloudstackcollab.org/CfP/" target="_blank" rel="noopener noreferrer">Call for Proposals</a> (CfP) for the second CloudStack Collaboration Conference is now open! The conference is being held in Santa Clara, CA from Sunday June 23 through Tuesday June 25.</p>
 
 <p>The Collaboration Conference will feature tracks for users, developers, and integrators of Apache CloudStack. We&#8217;re looking for presentations that provide insight into best practices in deploying and developing Apache CloudStack. </p>
 
@@ -14,7 +14,7 @@ slug: apache_cloudstack_2013_collaboration_conference
 
 <p>The program committee will be looking for presentations and workshops related to working with and developing Apache CloudStack. This includes everything from running CloudStack at scale, best practices for working with IaaS clouds, discussions about CloudStack&#8217;s architecture, proposals for feature development, and more. We&#8217;re also open to talks that go hand-in-hand with managing Apache CloudStack, like configuration management and monitoring tools. </p>
 
-<p>In short, if it&#8217;s relevant to Apache CloudStack development, deployment, and integration, we&#8217;re interested in what you might have to say. For an example of what we&#8217;re looking for, check out some of the <a href="http://is.gd/CCC12vids">videos from last year&#8217;s event</a>.</p>
+<p>In short, if it&#8217;s relevant to Apache CloudStack development, deployment, and integration, we&#8217;re interested in what you might have to say. For an example of what we&#8217;re looking for, check out some of the <a href="http://is.gd/CCC12vids" target="_blank" rel="noopener noreferrer">videos from last year&#8217;s event</a>.</p>
 
 ## Timeline and Deadlines {#timelineanddeadlines}
 

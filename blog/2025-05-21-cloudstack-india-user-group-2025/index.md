@@ -4,6 +4,8 @@ title: CloudStack India User Group 2025 – Greater Noida
 tags: [news]
 authors: [jamie]
 slug: csiug-2025
+mdx:
+  format: md
 ---
 
 [![](banner.png "CloudStack India User Group 2025")](/blog/csiug-2025)

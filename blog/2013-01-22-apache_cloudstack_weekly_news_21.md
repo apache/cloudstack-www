@@ -3,6 +3,8 @@ layout: post
 title: Apache CloudStack Weekly News - 21 January 2013
 
 slug: apache_cloudstack_weekly_news_21
+mdx:
+  format: md
 ---
 <p>As usual, a lot of activity on the -dev mailing list. Several VOTEs this week around features donated by Citrix, and quite a few upcoming events. Speaking of events, videos from the CloudStack Collaboration Conference are up on YouTube!</p>
 

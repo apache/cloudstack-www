@@ -10,7 +10,7 @@ CloudStack is a multi-hypervisor, multi-tenant, high-availability cloud manageme
 
 In the <strong>new blog series named CloudStack Integrations</strong>, we present a range of technologies with which CloudStack is integrated and can become part of your technology stack. You will be able to<strong>&nbsp;learn more about different software solutions, which can be combined with CloudStack</strong> and dive deep into specialized&nbsp;<strong>Technical Solution Briefs</strong>&nbsp;presenting the integrations.
 
-Today we will introduce you to <a href="https://tungsten.io/">Tungsten.</a>
+Today we will introduce you to <a href="https://tungsten.io/" target="_blank" rel="noopener noreferrer">Tungsten.</a>
 
 <!-- truncate -->
 
@@ -30,9 +30,9 @@ Today we will introduce you to <a href="https://tungsten.io/">Tungsten.</a>
 <p><span><strong>The Community Adopting the Integration of Apache CloudStack and Tungsten Fabric</strong></span></p>
 <p>A number of community members have already adopted Tungsten Fabric as part of their cloud infrastructure. We reached out to the community to hear their thoughts on the integration and how it benefits their organisation.</p>
 <p><em>&lsquo;&rsquo;The EWERK Group mainly serves organizations in system-relevant industries with regulated IT. In these industries, highly complex IT infrastructure projects place special demands on the network. In order to meet these requirements, a future-oriented further development with the highest demand on technological know-how and flexibility of the software is needed. The support of Tungsten Fabric helps us to meet these requirements.&rsquo;&rsquo;</em></p>
-<p>-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Sven Vogel, Senior Manager R&amp;D for Cloud and Infrastructure - </strong><a href="https://www.ewerk.com/startseite"><strong>EWERK</strong></a></p>
+<p>-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Sven Vogel, Senior Manager R&amp;D for Cloud and Infrastructure - </strong><a href="https://www.ewerk.com/startseite" target="_blank" rel="noopener noreferrer"><strong>EWERK</strong></a></p>
 <p><em>"ENA is committed to the continued success of Apache CloudStack and we felt integrating Tungsten Fabric, a class leading open source Software Defined Networking (SDN) product addresses a key feature gap"</em>, remarked Simon Weller. <em>"ENA has been part of Apache CloudStack since its inception and we're proud that we're able to continue our work within the ACS community".</em></p>
-<p>-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Simon Weller, VP of Technology - </strong><a href="https://www.ena.com/"><strong>Education Networks of America</strong></a><strong>&nbsp;</strong></p>
+<p>-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Simon Weller, VP of Technology - </strong><a href="https://www.ena.com/" target="_blank" rel="noopener noreferrer"><strong>Education Networks of America</strong></a><strong>&nbsp;</strong></p>
 
 <p><strong>About Tungsten Fabric</strong></p>
 <p>Tungsten Fabric is an open-source network and security orchestrator which provides secure connectivity for cloud-native environments. Tungsten Fabric enables developers, network and security operations staff to deploy zero-trust micro-segmentation within a DevOps workflow to reduce the friction in application deployment. It ensures performance and security for deployments of tens of thousands of nodes at Tier 1 service providers, major research centers and enterprises with global operations.</p>

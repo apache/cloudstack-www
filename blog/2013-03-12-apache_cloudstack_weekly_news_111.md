@@ -3,6 +3,8 @@ layout: post
 title: Apache CloudStack Weekly News - 11 March 2013
 
 slug: apache_cloudstack_weekly_news_111
+mdx:
+  format: md
 ---
 <p><img src="/img/imported/3b5a1e4e-90cb-469e-a58a-512bdcc28007?t=true" alt="acwn-icon.png" align="left"></img>This week the project started the vote to determine whether the Apache CloudStack project feels ready to self-govern, discussions were held about implementing BVT (and how), and the PPMC announced its consensus for the proposed PMC chair. In addition, several technical discussions for features and processes within the project, and discussion on the -marketing list about the design of the Web site.</p>
 
