@@ -57,9 +57,9 @@ ingestion, Hypervisor agnostic simple DRS, CAPC aware CKS, OAuth2, DRaaS with
 Multi zone disaster recovery, etc and a summary of improvements added since the
 previous major LTS release of the CloudStack, ie, 4.18.0.
 
-[![](youtube/02-whatsnew4.19.png "What's New in CloudStack 4.19 - video")](https://www.youtube.com/watch?v=2TOM0oI80fU&si=I4k8FQJ_XGp4gDDK9&controls=0)
+[![](youtube/02-whatsnew4.19.png "What’s New in CloudStack 4.19 - video")](https://www.youtube.com/watch?v=2TOM0oI80fU&si=I4k8FQJ_XGp4gDDK9&controls=0)
 
-[![](slides/02-whatsnew.png "What's New in CloudStack 4.19 - slides")](https://www.slideshare.net/slideshow/embed_code/key/CeiT7H0R6N62rM?hostedIn=slideshare&page=upload)
+[![](slides/02-whatsnew.png "What’s New in CloudStack 4.19 - slides")](https://www.slideshare.net/slideshow/embed_code/key/CeiT7H0R6N62rM?hostedIn=slideshare&page=upload)
 
 ### Keynote Talk: Open Source is Not Dead, [Charles Schulz](https://www.linkedin.com/in/charlesschulz/)
 

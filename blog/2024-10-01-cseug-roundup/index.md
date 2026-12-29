@@ -41,7 +41,7 @@ Giles’s talk provided a detailed overview of the latest advancements and upcom
 
 Looking ahead to version 4.20, the session outlined anticipated features and offer a quick sneak peek into the project roadmap.
 
-[![](4.20-preview.png "What's new in 4.20 - slides")](https://www.slideshare.net/slideshow/embed_code/key/mRYMTfOFJBdFbL)
+[![](4.20-preview.png "What’s new in 4.20 - slides")](https://www.slideshare.net/slideshow/embed_code/key/mRYMTfOFJBdFbL)
 
 ## VM-HA with CloudStack and Linstor, Rene Peinthor, [LINBIT](https://linbit.com)
 

@@ -56,7 +56,7 @@ Boris Stoyanov explored the latest Apache CloudStack 4.23 release and its newest
 
 The session highlighted improvements in performance, usability, and scalability, while also providing practical guidance on applying these updates in real-world environments to maximize the value of CloudStack deployments.
 
-[![](CloudStack.png "What's New in Apache CloudStack – Release and Features Overview – slides")](https://www.slideshare.net/slideshow/what-s-new-in-apache-cloudstack-boris-stoyanov/287784113)
+[![](CloudStack.png "What’s New in Apache CloudStack – Release and Features Overview – slides")](https://www.slideshare.net/slideshow/what-s-new-in-apache-cloudstack-boris-stoyanov/287784113)
 
 ##### A Deep Dive into the Integration of CloudStack and Ceph Primary Storage – [Wido den Hollander](https://www.linkedin.com/in/widodh/), [Your.Online](https://your.online/)
 

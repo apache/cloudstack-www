@@ -51,9 +51,9 @@ Hypervisor agnostic simple DRS, CAPC aware CKS, OAuth2, DRaaS with Multi zone
 disaster recovery, etc and a summary of improvements added since the previous
 major LTS release of the CloudStack, ie, 4.18.0.
 
-[![](youtube/WhatsNew.png "Whats's new in CloudStack 4.19 - video")](https://www.youtube.com/watch?v=-uDdCrV9bFU&list=PLnIKk7GjgFlYRGmxK70VXSgpNXjEBHpYw&index=2)
+[![](youtube/WhatsNew.png "What’s new in CloudStack 4.19 - video")](https://www.youtube.com/watch?v=-uDdCrV9bFU&list=PLnIKk7GjgFlYRGmxK70VXSgpNXjEBHpYw&index=2)
 
-[![](slideshare/WhatsNew.png "Whats's new in CloudStack 4.19 - slides")](https://www.slideshare.net/slideshow/embed_code/key/pG7OmG75QZYBNW)
+[![](slideshare/WhatsNew.png "What’s new in CloudStack 4.19 - slides")](https://www.slideshare.net/slideshow/embed_code/key/pG7OmG75QZYBNW)
 
 
 ## How We Grew Up with CloudStack and its Journey, [Dilip Singh](https://www.linkedin.com/in/dilip-singh-10956256/)
