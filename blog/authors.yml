@@ -1,12 +1,12 @@
 abhisar:
   name: Abhisar Sinha
-  title: ACS committer
+  title: Committer
   url: https://github.com/abh1sar
   image_url: /img/authors/abhisar.jpg
 
 antonia:
   name: Antonia Shehova-Vasileva
-  title: contributor
+  title: Contributor
   url: http://www.linkedin.com/in/antonia-shehova-vasileva
   image_url: /img/authors/antonia.jpeg
 
@@ -18,13 +18,13 @@ bobby:
 
 daan:
   name: Daan Hoogland
-  title: Apache Foundation Member
+  title: PMC Member, ASF Member
   url: https://github.com/DaanHoogland
   image_url: /img/authors/dahn.png
 
 gutoveronezi:
   name: Daniel Augusto Veronezi Salvador
-  title: PMC Member
+  title: PMC Member, ASF Member
   url: https://github.com/gutoveronezi
   image_url: /img/authors/gutoveronezi.jpeg
 
@@ -36,7 +36,7 @@ ivet:
 
 jamie:
   name: Jamie Pell
-  title: Community Contributor
+  title: Committer
   url: https://github.com/jamiepell10
   image_url: /img/authors/jamie.png
 
@@ -48,7 +48,7 @@ joaojandre:
 
 kiran:
   name: Kiran Chavala
-  title: ACS committer
+  title: PMC Member
   url: https://github.com/kiranchavala
   image_url: /img/authors/kiran.jpg
 
@@ -66,7 +66,7 @@ nux:
 
 rohit:
   name: Rohit Yadav
-  title: PMC Member
+  title: PMC Member, ASF Member
   url: https://github.com/rohityadavcloud
   image_url: /img/authors/rohit.png
 
@@ -114,6 +114,6 @@ vishesh:
 
 wido:
   name: Wido den Hollander
-  title: PMC Member
+  title: PMC Chair, ASF Member
   url: https://github.com/wido
   image_url: /img/authors/wido.png
