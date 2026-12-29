@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Apache CloudStack Terraform Provider 0.7.0 Release
+description: The Apache CloudStack project is pleased to announce the release of CloudStack Terraform Provider v0.7.0.
 tags: [announcement]
 authors: [suresh]
 slug: terraform-provider-0.7.0-release

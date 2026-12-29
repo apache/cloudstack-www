@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Apache CloudStack 4.20.0.0 Release
+description: The Apache CloudStack project is pleased to announce the release of CloudStack 4.20.0.0.
 tags: [announcement]
 authors: [joaojandre]
 slug: cloudstack-4.20.0.0-release

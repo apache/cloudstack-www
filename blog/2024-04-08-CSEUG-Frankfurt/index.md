@@ -1,6 +1,7 @@
 ---
 layout: post
 title: CloudStack European User Group – September 19th, Frankfurt, Germany
+description: CloudStack European User Group 2024 is scheduled for September 19th and will happen in Frankfurt, Germany!
 tags: [news]
 authors: [ivet]
 slug: cseug-2024

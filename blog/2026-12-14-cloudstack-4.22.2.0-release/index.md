@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Apache CloudStack 4.22.2.0 Release
+description: The Apache CloudStack project is pleased to announce the release of CloudStack 4.22.2.0.
 tags: [announcement]
 authors: [vladi]
 slug: cloudstack-4.22.2.0-release
