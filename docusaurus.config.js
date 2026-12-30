@@ -1,8 +1,7 @@
 // @ts-check
 // Note: type annotations allow type checking and IDEs autocompletion
 
-const lightCodeTheme = require('prism-react-renderer/themes/github');
-const darkCodeTheme = require('prism-react-renderer/themes/dracula');
+const {themes: {github: lightCodeTheme, dracula: darkCodeTheme}} = require('prism-react-renderer');
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -11,7 +10,11 @@ const config = {
   url: 'https://cloudstack.apache.org',
   baseUrl: '/',
   onBrokenLinks: 'log',
-  onBrokenMarkdownLinks: 'throw',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
+  },
   favicon: 'img/favicon.ico',
 
   clientModules: [
@@ -48,6 +51,9 @@ const config = {
           showReadingTime: false,
           blogSidebarTitle: 'Recent Posts',
           blogSidebarCount: 10,
+          feedOptions: {
+            limit: false,
+          },
           editUrl: 'https://github.com/apache/cloudstack-www/tree/main/',
         },
         theme: {

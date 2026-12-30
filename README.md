@@ -11,8 +11,8 @@ For contributing changes such as adding/editing blogs, please see the:
 
 ## Prerequisite
 
-Apache CloudStack website is powered by [Docusaurus 2](https://docusaurus.io/).
-Please install Node.js v16 or later and yarn.
+Apache CloudStack website is powered by [Docusaurus 3](https://docusaurus.io/).
+Please install Node.js v20 or later and yarn.
 
 ## Local Development
 

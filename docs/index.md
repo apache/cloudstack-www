@@ -18,7 +18,7 @@ For basic Markdown syntax reference, please refer:
 https://www.markdownguide.org/basic-syntax/
 
 Refer to the following for Docusaurus supported markdown features:
-https://docusaurus.io/docs/2.x/markdown-features
+https://docusaurus.io/docs/markdown-features
 
 ## Working with the Website, Pages and Blogs
 
@@ -50,6 +50,17 @@ https://github.com/apache/cloudstack-www/tree/main/blog/.blog-template
 
 Use the provided index.md to specify attribute of your blog such as title, tags
 (categories), authors and the slug (the permalink).
+
+The title of the blog is shown as the main heading. Start the headings in your
+content at `##`, as the first `#` heading is not shown.
+
+Write a link that shows its own address as a plain URL or as a Markdown link, and
+not as `<a href="https://example.com">https://example.com</a>`. The URL inside
+the `<a>` would become a second link, which breaks the page without failing the
+build.
+
+In the title or alt text of an image, write `’` instead of `'` and `and` instead
+of `&`. Docusaurus shows those characters as codes, such as `What&#39;s New`.
 
 Having all your blog content and assets in a blog directory makes it easier to
 work with GitHub's editor and allows you to visually contribute changes.
@@ -134,7 +145,7 @@ If you don't want table of contents show up on right-side of a page/blog, then
 don't use the Markdown syntax for h2 (##), h3 (###) etc. instead use the HTML
 `<h2>`, `<h3>` etc. which will not show the ToC on a page/blog.
 
-Further reference: https://docusaurus.io/docs/2.x/markdown-features/toc
+Further reference: https://docusaurus.io/docs/markdown-features/toc
 
 ## Images
 
@@ -149,7 +160,7 @@ Which results in:
 
 ![](/img/banner.svg "Example image title")
 
-Further reference: https://docusaurus.io/docs/2.x/markdown-features/assets
+Further reference: https://docusaurus.io/docs/markdown-features/assets
 
 ## Buttons
 
@@ -191,7 +202,7 @@ Example of code block:
 
 ## Using Admonitions
 
-Refer to https://docusaurus.io/docs/2.x/markdown-features/admonitions
+Refer to https://docusaurus.io/docs/markdown-features/admonitions
 
 
 :::tip
