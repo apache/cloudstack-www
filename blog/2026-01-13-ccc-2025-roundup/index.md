@@ -15,7 +15,7 @@ annual in person event once again provided a valuable space for
 collaboration, knowledge sharing, and shaping the future of Apache
 CloudStack.
 
-<!-- truncate -->
+{/* truncate */}
 
 Hosted at the Enterprise Hotel in Milan, the conference featured a
 packed agenda of technical sessions, deep dive workshops, and open

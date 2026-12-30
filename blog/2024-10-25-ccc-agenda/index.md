@@ -24,7 +24,7 @@ Registrations are still open for the conference for those still considering atte
 <a class="button button--primary" href="https://www.eventbrite.com/e/cloudstack-collaboration-conference-2024-tickets-879401903767?aff=oddtdtcreator" target="_blank">Register</a>
 </div>
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Get Involved in the CloudStack Hackathon on the First Day
 

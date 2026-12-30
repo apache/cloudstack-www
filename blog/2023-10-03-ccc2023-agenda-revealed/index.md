@@ -16,7 +16,7 @@ The wait is finally over, as the conference agenda has just been released,
 giving attendees the chance to plan their schedules and make the most of this
 extraordinary gathering of cloud enthusiasts, developers, and industry leaders.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## A Glimpse into the Agenda
 

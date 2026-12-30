@@ -30,7 +30,7 @@ This blog provides a summary of the event, featuring the session slides and reco
 
 <a class="button button--primary button--lg" href="https://photos.app.goo.gl/9Ke53cngVzTCS2wE7" target="_blank">View Photo Gallery</a><br/>
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Day 1 Sessions
 

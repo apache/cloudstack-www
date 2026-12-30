@@ -17,7 +17,7 @@ technical sessions, collaborative community interactions, and
 practical insights into real-world deployments and advancements within
 the Apache CloudStack ecosystem.
 
-<!-- truncate -->
+{/* truncate */}
 
 Organised annually by the CloudStack EU Community and with the support
 of longtime contributors and sponsors including ShapeBlue, ProIO, and

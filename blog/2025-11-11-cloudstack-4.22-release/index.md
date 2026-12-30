@@ -14,7 +14,7 @@ The CloudStack 4.22 release is the most recent release of the cloud management p
 
 The 4.22 release contains 10 new features, around 15 improvements and more than 140 bug fixes since 4.21. Some of the highlights include:
 
-<!-- truncate -->
+{/* truncate */}
 
 · Enhanced Backup and Disaster Recovery
 
@@ -88,12 +88,12 @@ https://www.shapeblue.com/cloudstack-packages/
 
 </div>
 <div className="col col--9">
-<em>
+<div className="fst-italic">
 Apache CloudStack 4.22.0 is a Long-Term Support (LTS) release, marking an important milestone for the project after a significant development cycle. This release delivers a range of powerful new features and enhancements that help organizations build more reliable, scalable, and efficient cloud environments while simplifying operations and management.
 
 Over the past few months, contributors and committers from around the world have worked collaboratively to make this release possible focusing not only on feature innovation but also on quality, stability, and security. CloudStack 4.22 introduces several key capabilities such as enhanced backup and disaster recovery, SSL offloading for load balancers, Proxmox console access in the extensions framework, VMware-to-KVM migration improvements, and broader OS platform support including EL10 and openSUSE 15.6.
 The Apache CloudStack community is observing an accelerated shift of Cloud Service Providers and Private Cloud builders towards open, transparent, and community-led cloud computing platforms. Our collective focus remains on ensuring the long-term sustainability and growth of the project.”
-</em>
+</div>
 
 \- Harikrishna Patnala, CloudStack Committer & PMC Member, 4.22 Release Manager
 </div>

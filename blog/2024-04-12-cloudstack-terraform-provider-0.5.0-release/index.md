@@ -13,7 +13,7 @@ provider v0.5.0. Terraform is an open-source infrastructure as code software
 tool that provides a consistent CLI workflow to manage resources in many
 public/private clouds.
 
-<!-- truncate -->
+{/* truncate */}
 
 Terraform v0.5.0 comes packed with several new features, enhancements,
 and bug fixes to make it even more robust and reliable.

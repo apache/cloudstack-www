@@ -15,7 +15,7 @@ and technology enthusiasts for a full day of technical presentations,
 knowledge sharing, and engaging community discussions - highlighting
 the continued growth and momentum of the CloudStack community.
 
-<!-- truncate -->
+{/* truncate */}
 
 <div class="col col-3 col-lg text-center">
   <a class="button button--primary" href="https://www.youtube.com/watch?v=GTN-l-B-iPY&list=PLnIKk7GjgFlbrStHohANRr8-IuX4EE1pq" target="_blank" rel="noopener noreferrer">Watch Session Recordings</a>

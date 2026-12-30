@@ -25,7 +25,7 @@ multi-tenant IaaS cloud offering that aligns seamlessly with their mission.
 <br/>
 <br/>
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Tailoring Solutions in the Digital Age
 

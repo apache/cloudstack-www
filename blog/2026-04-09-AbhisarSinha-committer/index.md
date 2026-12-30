@@ -17,7 +17,7 @@ explore his perspective on recent developments in Apache CloudStack,
 as well as what he would like to see next as the project continues to
 evolve.
 
-<!-- truncate -->
+{/* truncate */}
 
 ##### Introduce yourself in a few words and what your current job role is
 

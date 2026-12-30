@@ -13,7 +13,7 @@ listed below. Affected users are recommended to
 [upgrade](https://cloudstack.apache.org/downloads) their CloudStack
 installations.
 
-<!-- truncate -->
+{/* truncate */}
 
 [**CVE-2024-29006**](https://www.cve.org/CVERecord?id=CVE-2024-29006): x-forwarded-for HTTP header parsed by default
 

@@ -26,7 +26,7 @@ The Call for Presentations is open! When proposing a talk, you can choose to pre
 <a class="button button--primary button--lg" href="https://docs.google.com/forms/d/1jqEGPG6Xf2MwR5_u0RKySkNOti-pzxvDYQBYkCAV6o0" target="_blank">Submit a Talk</a>
 <br/>
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Agenda
 

@@ -15,7 +15,7 @@ The CloudStack 4.18.1.0 release is a maintenance release as part of
 its 4.18.x LTS branch and contains around 200 fixes and
 improvements since the CloudStack 4.18.0.0 release.
 
-<!-- truncate -->
+{/* truncate */}
 
 Some of the highlights include:
 

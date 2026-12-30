@@ -20,7 +20,7 @@ historically part of the Kubernetes codebase which was later removed
 and donated to the project to allow for further maintenance of the
 provider plugin.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Documentation
 

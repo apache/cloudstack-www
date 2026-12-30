@@ -12,7 +12,7 @@ In the <strong>new blog series named CloudStack Integrations</strong>, we presen
 
 Today we will introduce you to <a href="https://tungsten.io/" target="_blank" rel="noopener noreferrer">Tungsten.</a>
 
-<!-- truncate -->
+{/* truncate */}
 
 <h1>Tungsten Fabric's Integration with Apache CloudStack</h1>
 

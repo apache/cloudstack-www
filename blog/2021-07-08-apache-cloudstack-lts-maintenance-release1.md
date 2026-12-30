@@ -10,7 +10,7 @@ slug: apache-cloudstack-lts-maintenance-release1
 The Apache CloudStack project is pleased to announce the release of CloudStack 4.15.1.0.
 The CloudStack 4.15.1.0 release is a maintenance release as part of its 4.15.x LTS branch and contains more than 350 fixes and improvements since the CloudStack 4.15.0.0 release.
 
-<!-- truncate -->
+{/* truncate */}
 
 CloudStack LTS branches are supported for 18 months and will receive updates for the first 12 months and only security updates in the last 6 months.
 

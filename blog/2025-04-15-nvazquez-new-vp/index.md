@@ -25,7 +25,7 @@ months I have been contributing to features like VMware to KVM
 migration, the support for Virtual Appliances on VMware, the
 Multi-Architecture Zones.
 
-<!-- truncate -->
+{/* truncate */}
 
 I have been working as a Senior Software Engineer at
 [ShapeBlue](https://www.shapeblue.com/) for the last 8 years, which is

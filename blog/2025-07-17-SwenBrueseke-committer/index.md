@@ -10,7 +10,7 @@ slug: swen-brueseke-committer
 
 [Swen Brüseke](https://www.linkedin.com/in/swen-br%C3%BCseke-391912193/) has recently been appointed as a Committer to the Apache CloudStack project. In this interview, Swen shares insights into his professional journey, his views on open-source development, recent projects he’s contributed to, and his perspective on the future of the CloudStack community.
 
-<!-- truncate -->
+{/* truncate */}
 
 Click the button below to view the full list of current project members.
 

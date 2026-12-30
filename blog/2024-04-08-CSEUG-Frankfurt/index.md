@@ -20,7 +20,7 @@ Hosting Provider and a long-time CloudStack community supporter. The
 venue to accommodate the CloudStack European User Group 2024 is Nio
 House Frankfurt.
 
-<!-- truncate -->
+{/* truncate */}
 
 <div class="col col-3 col-lg text-center">
 <a class="button button--primary"

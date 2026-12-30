@@ -10,7 +10,7 @@ The Apache CloudStack Community is an ever-growing and rapidly-developed communi
 
 Meet David Jumani - a Software Engineer and a Committer to the Apache CloudStack Project. David studied Computer Science and Engineering, and after graduation, he worked at some of the biggest virtualization and networking companies (such as VMware, Cisco and General Electric) developing cloud and on-premise applications, such as an incident co-relation engine (from which relationships can be drawn from monitoring events). He is based in India, was a national rugby player, dislikes coffee and enjoys trekking and going on long rides.
 
-<!-- truncate -->
+{/* truncate */}
 
 <b>Introduce yourself with a few words?</b>
 

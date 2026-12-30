@@ -16,7 +16,7 @@ invaluable platform for students to collaborate with prominent open-source
 organizations, and Apache CloudStack is proud to be a part of this
 transformative journey.
 
-<!-- truncate -->
+{/* truncate */}
 
 As an open-source Infrastructure-as-a-Service (IaaS) platform, Apache CloudStack
 has consistently provided a robust, scalable, and reliable solution for building

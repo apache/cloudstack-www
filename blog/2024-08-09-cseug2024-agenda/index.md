@@ -19,7 +19,7 @@ CloudStack community.
 <a class="button button--primary button--lg" href="https://www.eventbrite.co.uk/e/cloudstack-european-user-group-germany-tickets-879369205967" target="_blank">Register</a><br/>
 </div>
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Event Agenda
 

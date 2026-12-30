@@ -36,7 +36,7 @@ If your load balancers are on VPC networks, read the
 [upgrade notes](https://github.com/apache/cloudstack-kubernetes-provider/blob/v1.3.0/README.md#upgrading)
 before upgrading.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Documentation
 

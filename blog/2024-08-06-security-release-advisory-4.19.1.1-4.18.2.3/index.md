@@ -14,7 +14,7 @@ Apache CloudStack project announces the release of LTS security releases
 address CVE-2024-42062 and CVE-2024-42222, both of severity rating 'critical',
 explained below.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## [CVE-2024-42062](https://www.cve.org/CVERecord?id=CVE-2024-42062): User Key Exposure to Domain Admins
 

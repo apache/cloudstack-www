@@ -16,7 +16,7 @@ Noida and supported by ShapeBlue, Yotta and LINBIT, the event was
 packed with technical talks, deployment insights, and collaborative
 energy.
 
-<!-- truncate -->
+{/* truncate */}
 
 <div class="col col-3 col-lg text-center">
   <a class="button button--primary" href="https://www.youtube.com/playlist?list=PLnIKk7GjgFlaO1t3mtHeJ_g_MKBQKnfkR" target="_blank">Watch Session Recordings</a>

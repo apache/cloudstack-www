@@ -18,7 +18,7 @@ They started in 2009 as a managed services provider, later expanding into
 private cloud solutions. As demand grew, they faced a similar challenge to many
 in our community:
 
-<!-- truncate -->
+{/* truncate */}
 
 <div className="row">
 <div className="col col--4">

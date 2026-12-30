@@ -23,7 +23,7 @@ supporting the event and helping make it a reality –
 This blog shares the session recordings and descriptions for those who were not
 able to attend.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Sessions
 

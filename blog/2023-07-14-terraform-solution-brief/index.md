@@ -15,7 +15,7 @@ competitiveness. This requires companies to utilize tools capable of providing
 the agility to deliver new features, scalability, and infrastructure anywhere
 almost instantly.
 
-<!-- truncate -->
+{/* truncate */}
 
 [Terraform](https://www.terraform.io/) is an open-source infrastructure-as-code
 tool created by Hashicorp and Licensed through the Apache 2 License. By using

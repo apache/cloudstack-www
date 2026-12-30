@@ -13,7 +13,7 @@ installation and usage have been limited to just a few modern platforms due to
 the dependency on Python 2.7, meaning it is hard to install on older
 distributions such as CentOS6.
 
-<!-- truncate -->
+{/* truncate */}
 
 Over the past two years, several attempts have been made to make the code compatible across Python 2.6, 2.7 and 3.x. However, it proved to be a maintenance and release challenge – making it code compatible across all the platforms, all the Python versions and the varied dependency versions; whilst also keeping it easy to install and use. During late 2017, an experimental CloudMonkey rewrite called cmk was written in Go, a modern, statically typed and compiled programming language which could produce cross-platforms standalone binaries. Finally, in early 2018, after reaching a promising state the results of the experiment were shared with the community, to build support and gather feedback for moving the CloudMonkey codebase to Go and deprecate the Python version.
 <br/>

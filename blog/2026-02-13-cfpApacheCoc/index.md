@@ -28,7 +28,7 @@ Geospatial, Financial Tech, and many others. Each evening will also
 host Birds of a Feather sessions and informal gatherings designed to
 foster discussion, collaboration, and new ideas across projects.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## CloudStack Track at Community Over Code
 

@@ -16,7 +16,7 @@ as we gather for three days of immersive collaboration, insightful
 discussions, and cutting-edge innovation.
 
 
-<!-- truncate -->
+{/* truncate */}
 
 <div class="col col-3 col-lg text-center">
 <a class="button button--primary"

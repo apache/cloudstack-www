@@ -10,7 +10,7 @@ The Apache CloudStack Community is an ever-growing and rapidly-developed communi
 
 Meet <a href="https://github.com/Pearl1594" target="_blank" rel="noopener noreferrer">Pearl Dsilva</a> – one of the CloudStack Committers. Learn more about her!
 
-<!-- truncate -->
+{/* truncate */}
 
 <b>Introduce yourself with a few words?</b>
 

@@ -12,7 +12,7 @@ From <b>March 23–26, 2026</b>, CloudFest returns to <b>Europa-Park in
 Rust, Germany</b>, bringing together the global internet infrastructure
 community for four days of networking, technology, and innovation.
 
-<!-- truncate -->
+{/* truncate */}
 
 Apache CloudStack will once again be represented at the event, with
 the project exhibiting at booth R36. Attendees will have the

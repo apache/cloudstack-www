@@ -22,7 +22,7 @@ collaborative, vendor-neutral discussions. Open-source communities
 from across the globe will converge to freely exchange ideas and
 strategize on various projects.
 
-<!-- truncate -->
+{/* truncate */}
 
 <div class="col col-3 col-lg text-center">
 <a class="button button--primary"

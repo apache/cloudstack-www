@@ -22,7 +22,7 @@ innovation and outlines his vision for the future of CloudStack, including
 sovereign cloud initiatives, AI-ready infrastructure, and continued growth
 driven by flexibility and vendor independence.
 
-<!-- truncate -->
+{/* truncate */}
 
 ##### Introduce yourself in a few words and what your job role/company is?
 

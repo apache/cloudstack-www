@@ -17,7 +17,7 @@ exhibiting at this year's CloudFest. This will provide the opportunity
 to share Apache CloudStack’s capabilities to the wider cloud computing
 industry.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Get a Free Ticket!
 

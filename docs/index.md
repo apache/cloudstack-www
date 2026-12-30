@@ -73,12 +73,12 @@ You may further read https://docusaurus.io/docs/blog for advance changes and
 refer to the misc section on this page for various components that you case use.
 
 A common use-case is to have a header file and a way to limit how much of the
-post shows up on the blog roll. For this, to add read-more we can add a `<!--
-truncate -->` in your blog post (the index.md file):
+post shows up on the blog roll. For this, to add read-more we can add a
+`{/* truncate */}` in your blog post (the index.md file):
 
 ```
 ...blog content...
-<!-- truncate -->
+{/* truncate */}
 ...blog content...
 ```
 

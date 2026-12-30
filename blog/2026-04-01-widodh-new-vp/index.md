@@ -21,7 +21,7 @@ from the cloud industry.  This blog shares key snippets from [Wido’s
 first interview](https://www.youtube.com/watch?v=wP7ogfFPDLk) since
 being voted CloudStack VP for 2026.
 
-<!-- truncate -->
+{/* truncate */}
 
 ## Getting started with CloudStack
 

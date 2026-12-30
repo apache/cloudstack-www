@@ -19,7 +19,7 @@ Apiculus is developed by [IndiQus Technologies](https://www.apiculus.com/), an
 India-based cloud solutions company that has set up and managed over 25 public,
 private and hybrid clouds globally.
 
-<!-- truncate -->
+{/* truncate */}
 
 ![](apiculus.png "Apiculus")
 

@@ -21,7 +21,7 @@ I decided to interview the project’s current VP, [Rohit
 Yadav](https://www.linkedin.com/in/rohityadavcloud/), to get his thoughts on the
 annual event.
 
-<!-- truncate -->
+{/* truncate */}
 
 **Why should individuals and organisations in the cloud industry be excited to
 attend CloudStack Collab 2023?**
