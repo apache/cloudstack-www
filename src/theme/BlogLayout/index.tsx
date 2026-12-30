@@ -74,6 +74,15 @@ export default function BlogLayout(props) {
                     Meet the Community
                   </Link>
                 </li>
+                <li className={'sidebarItem'}>
+                  <Link
+                    isNavLink
+                    href="/blog/authors"
+                    className={'sidebarItemLink'}
+                    activeClassName={'sidebarItemLinkActive'}>
+                    Authors
+                  </Link>
+                </li>
               </ul>
             </nav>
           </aside>

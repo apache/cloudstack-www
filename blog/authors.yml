@@ -1,119 +1,179 @@
 abhisar:
+  page: true
   name: Abhisar Sinha
   title: Committer
   url: https://github.com/abh1sar
+  socials:
+    github: https://github.com/abh1sar
   image_url: /img/authors/abhisar.jpg
 
 antonia:
+  page: true
   name: Antonia Shehova-Vasileva
   title: Contributor
   url: http://www.linkedin.com/in/antonia-shehova-vasileva
+  socials:
+    linkedin: http://www.linkedin.com/in/antonia-shehova-vasileva
   image_url: /img/authors/antonia.jpeg
 
 bobby:
+  page: true
   name: Boris Stoyanov (Bobby)
   title: PMC Member
   url: https://github.com/borisstoyanov
+  socials:
+    github: https://github.com/borisstoyanov
   image_url: /img/authors/bobby.png
 
 daan:
+  page: true
   name: Daan Hoogland
   title: PMC Member, ASF Member
   url: https://github.com/DaanHoogland
+  socials:
+    github: https://github.com/DaanHoogland
   image_url: /img/authors/dahn.png
 
 gutoveronezi:
+  page: true
   name: Daniel Augusto Veronezi Salvador
   title: PMC Member, ASF Member
   url: https://github.com/gutoveronezi
+  socials:
+    github: https://github.com/gutoveronezi
   image_url: /img/authors/gutoveronezi.jpeg
 
 ivet:
+  page: true
   name: Ivet Petrova
   title: PMC Member
   url: https://github.com/IvetPM
+  socials:
+    github: https://github.com/IvetPM
   image_url: /img/authors/ivet.png
 
 jamie:
+  page: true
   name: Jamie Pell
   title: Committer
   url: https://github.com/jamiepell10
+  socials:
+    github: https://github.com/jamiepell10
   image_url: /img/authors/jamie.png
 
 joaojandre:
+  page: true
   name: João Jandre Paraquetti
   title: PMC Member
   url: https://github.com/JoaoJandre
+  socials:
+    github: https://github.com/JoaoJandre
   image_url: /img/authors/joao.jpg
 
 kiran:
+  page: true
   name: Kiran Chavala
   title: PMC Member
   url: https://github.com/kiranchavala
+  socials:
+    github: https://github.com/kiranchavala
   image_url: /img/authors/kiran.jpg
 
 nicolas:
+  page: true
   name: Nicolas Vazquez
   title: PMC Member
   url: https://github.com/nvazquez
+  socials:
+    github: https://github.com/nvazquez
   image_url: /img/authors/nicolas.png
 
 nux:
+  page: true
   name: Nux
   title: PMC Member
   url: https://www.nux.ro
+  socials:
+    website: https://www.nux.ro
   image_url: /img/authors/nuxro.png
 
 rohit:
+  page: true
   name: Rohit Yadav
   title: PMC Member, ASF Member
   url: https://github.com/rohityadavcloud
+  socials:
+    github: https://github.com/rohityadavcloud
   image_url: /img/authors/rohit.png
 
 shwstppr:
+  page: true
   name: Abhishek Kumar
   title: PMC Member
   url: https://github.com/shwstppr
+  socials:
+    github: https://github.com/shwstppr
   image_url: /img/authors/abhishek.jpeg
 
 suresh:
+  page: true
   name: Suresh Anaparti
   title: PMC Member
   url: https://github.com/sureshanaparti
+  socials:
+    github: https://github.com/sureshanaparti
   image_url: /img/authors/Suresh.jpg
 
 pearl:
+  page: true
   name: Pearl Dsilva
   title: PMC Member
   url: https://github.com/Pearl1594
+  socials:
+    github: https://github.com/Pearl1594
   image_url: /img/authors/pearl.jpeg
 
 vladi:
+  page: true
   name: Vladimir Petrov
   title: PMC Member
   url: https://github.com/vladimirpetrov
+  socials:
+    github: https://github.com/vladimirpetrov
   image_url: /img/authors/vladi.jpg
 
 weizhou:
+  page: true
   name: Wei Zhou
   title: PMC Member
   url: https://github.com/weizhouapache
+  socials:
+    github: https://github.com/weizhouapache
   image_url: /img/authors/weizhou.jpg
 
 harikrishna:
+  page: true
   name: Harikrishna Patnala
   title: PMC Member
   url: https://github.com/harikrishna-patnala
+  socials:
+    github: https://github.com/harikrishna-patnala
   image_url: /img/authors/harikrishna.png
 
 vishesh:
+  page: true
   name: Vishesh Jindal
   title: PMC Member
   url: https://github.com/vishesh92
+  socials:
+    github: https://github.com/vishesh92
   image_url: /img/authors/vishesh.png
 
 wido:
+  page: true
   name: Wido den Hollander
   title: PMC Chair, ASF Member
   url: https://github.com/wido
+  socials:
+    github: https://github.com/wido
   image_url: /img/authors/wido.png

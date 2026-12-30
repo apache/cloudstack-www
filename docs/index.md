@@ -51,6 +51,10 @@ https://github.com/apache/cloudstack-www/tree/main/blog/.blog-template
 Use the provided index.md to specify attribute of your blog such as title, tags
 (categories), authors and the slug (the permalink).
 
+Authors are defined in `blog/authors.yml`. When you add an author, include
+`page: true` so that the author gets a page that lists their posts, and add a link
+to their profile under `socials`.
+
 The title of the blog is shown as the main heading. Start the headings in your
 content at `##`, as the first `#` heading is not shown.
 
